@@ -23,6 +23,7 @@ The mod is now called Stormwatcher. It says its name and version as the game sta
 - On a building: C places another, Ctrl+D deactivates or activates it, and F flips it, which moves an off-center entrance to the other end of its side.
 - A building's background sound keeps playing while the game is paused.
 - Opening a glade tells you what is in it.
+- Enter on a tree plays the game's own sound for marking or for clearing marks, as its tree buttons do.
 - You are told when an order is ready to deliver.
 - You are warned 30 seconds before a glade event's threat strikes and before the trader leaves.
 - The scanner has new categories for construction sites and buildings that need attention, and you can make your own.

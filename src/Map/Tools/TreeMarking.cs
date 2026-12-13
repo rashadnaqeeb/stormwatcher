@@ -1,6 +1,8 @@
 using System.Collections.Generic;
 using Eremite;
 using Eremite.MapObjects;
+using Eremite.Sound;
+using Eremite.View.HUD;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -70,8 +72,22 @@ namespace ATSAccessibility.Map.Tools {
 
 		public TreeMarkMode(bool unmark) { _unmark = unmark; }
 
-		public override void OnEnter()
-			=> MapToolsRegistration.Say(Loc.T(_unmark ? "maptools.trees.mode.unmark" : "maptools.trees.mode.mark"));
+		public override void OnEnter() {
+			PlayModeSound();
+			MapToolsRegistration.Say(Loc.T(_unmark ? "maptools.trees.mode.unmark" : "maptools.trees.mode.mark"));
+		}
+
+		// The click of the game's own button for this mode: the HUD's mark trees or clear marks
+		// slot, each with its own sound (SpecificButtonSound). The mode does not press it, since
+		// that would start the game's mouse brush.
+		private void PlayModeSound() {
+			foreach (var slot in Object.FindObjectsOfType<HarvestSlot>(true)) {
+				if (slot.IsCancel != _unmark) continue;
+				var click = slot.GetComponent<SpecificButtonSound>();
+				if (click != null && click.playClickSound) MB.SoundsManager?.PlaySoundEffect(click.sound?.GetNext());
+				return;
+			}
+		}
 
 		public override void OnLeave(MapModeEnd end) {
 			if (end == MapModeEnd.Finished || end == MapModeEnd.Replaced) return;
