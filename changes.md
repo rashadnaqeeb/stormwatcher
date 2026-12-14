@@ -1,6 +1,14 @@
 # Changelog
 
-## Changes since v1.8.0
+## Changes since v2.0.0
+
+### New features
+
+### Bug fixes
+
+### Internal
+
+## v2.0.0
 
 The mod is rewritten, and most keys changed. The README has the new ones, and the question mark lists those that work at any moment. Old mod settings are not carried over.
 
