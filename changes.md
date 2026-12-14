@@ -4,18 +4,15 @@
 
 The mod is rewritten, and most keys changed. The README has the new ones, and the question mark lists those that work at any moment. Old mod settings are not carried over.
 
-The mod is now called Stormwatcher. It says its name and version as the game starts. Its folders and files keep the old name, `ATSAccessibility`.
+The mod is now called Stormwatcher. Its folders and files keep the old name, `ATSAccessibility`.
 
 - All menus share the same keys. Tab moves between sections, arrows move within one, Enter presses or toggles, and Left and Right change values.
-- Ctrl+Home and Ctrl+End go to the top and bottom of a menu, out of any group or submenu.
 - Delete removes a building or resource, and Shift+Delete removes a building without the game asking first.
-- Shift+Up and Shift+Down change a good's delivery priority, in a glade event's rewards and a fishing pond's nets.
-- A tab, such as a building panel's or the options', opens its page as soon as you arrow onto it or find it by typing.
 - Space reads the details of anything in a menu. Press it again on a good, building or effect named there to read about that.
 - F2 describes what things look like: buildings, villagers, goods, cornerstones, forest mysteries, traders, world events and more, in menus and on the maps. Alt+F2 does it for the scanner.
 - In a settlement, Tab from the map reaches the build menu, pending rewards, stats, species, goods and windows. This replaces F1, F2 and F3.
 - On the world map, you move with Q, W, E, Z, X and C. The arrows no longer work there.
-- Rashad hates treeviews mode, in the settings under General, turns groups that open and close into submenus you move in and out of.
+- Rashad hates treeviews mode, in the settings under General, turns groups that open and close into submenus you move in and out of, similar to the older design.
 - Every key can be changed, in the new mod menu on Ctrl+M. You can also have a Windows voice speak instead of your screen reader.
 - On both maps, each step plays a short sound for what is on the tile or hex.
 - The species table in the settlement HUD has each species' needs and how many have them met, and a row of the needs species share.
@@ -26,7 +23,7 @@ The mod is now called Stormwatcher. It says its name and version as the game sta
 - Enter on a tree plays the game's own sound for marking or for clearing marks, as its tree buttons do.
 - You are told when an order is ready to deliver.
 - You are warned 30 seconds before a glade event's threat strikes and before the trader leaves.
-- The scanner has new categories for construction sites and buildings that need attention, and you can make your own.
+- The scanner has new categories for construction sites and buildings that need attention.
 - Enter on a villager opens their panel.
 - Bookmarks are saved with your settlement, and the world map has bookmarks too.
 - New languages: Czech, Hungarian, Italian, Japanese, Korean, Turkish and Ukrainian. If you don't play in English, the intro's subtitles are read in your language.
@@ -34,12 +31,7 @@ The mod is now called Stormwatcher. It says its name and version as the game sta
 - The question mark lists the keys that work right now, each kind in a group that Right opens.
 - From the map, Shift+O, Shift+R, Shift+T, Shift+C, Shift+Y and Shift+P open orders, recipes, trends, consumption, trade routes and payments.
 - Enter on a species in the HUD lists where its villagers work.
-- D on a hearth says how many live in its range out of its places, and its decoration points of each type.
-- Typed text, such as the scanner's search, edits like a text box.
 - The mod works with the game's free demo.
-- Fewer stutters: the mod makes far less memory garbage, most of all while you are in the settlement's Tab stops.
-- A button you cannot press says why, such as "Not enough Amber". During the tutorial, a locked control says "Locked for now".
-- Fixed: the mod could get stuck after leveling up at the end of a settlement.
 
 ## v1.8.0
 
