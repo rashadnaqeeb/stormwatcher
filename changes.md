@@ -4,6 +4,8 @@
 
 ### New features
 
+- The scanner's Needs Attention category leaves out buildings you made inactive.
+
 ### Bug fixes
 
 ### Internal

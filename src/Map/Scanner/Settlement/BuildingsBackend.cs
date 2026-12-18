@@ -89,6 +89,8 @@ namespace ATSAccessibility.Map.Scanner {
 	/// active cysts are counted). A glade event nobody has started is listed only while a threat of it
 	/// is counting down: a ruin or a cache can wait for ever. A building with two problems is one line
 	/// in "all", naming both, and a line under each problem.
+	/// Buildings the player made inactive are left out, whatever icons they show: the player chose
+	/// that, and the inactive icon is not a problem to attend to.
 	/// Missing workers are left out: a building waiting for workers is most of a settlement at
 	/// times, and W tells. Idle workers are in.
 	/// </summary>
@@ -159,6 +161,16 @@ namespace ATSAccessibility.Map.Scanner {
 			NotStarted, Unhappy, Full,
 		};
 
+		// The problems the scanner lists: all but the inactive one, as inactive buildings are left out.
+		private static readonly string[] Listed = {
+			Idle, NoFuel, NoGoods, NoBuilders, NoHearth, NoFields, LowWater, Blight,
+			NotStarted, Unhappy, Full,
+		};
+
+		// Whether the scanner lists this building at all: on the map, and not made inactive.
+		private static bool Listable(Building building)
+			=> BuildingsBackend.Present(building) && !building.BuildingState.isSleeping;
+
 		/// <summary>The problems the game shows over a building now, in words, for the quick info. Not
 		/// the cysts, which the tile readout counts, nor missing workers, which W tells.</summary>
 		public static IEnumerable<string> ProblemsOf(Building building) {
@@ -168,9 +180,9 @@ namespace ATSAccessibility.Map.Scanner {
 
 		public IEnumerable<ScanEntry> Scan() {
 			foreach (var building in GameMB.BuildingsService.Buildings.Values) {
-				if (!BuildingsBackend.Present(building)) continue;
+				if (!Listable(building)) continue;
 				bool any = false;
-				foreach (string problem in Problems) {
+				foreach (string problem in Listed) {
 					if (!HasOne(building, problem)) continue;
 					any = true;
 					yield return Entry(building, problem);
@@ -195,7 +207,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 		public bool Validate(ScanEntry entry, ScanPos? cursor) {
 			var building = (Building)entry.Data;
-			if (!BuildingsBackend.Present(building) || !Has(building, entry.Subcategory)) return false;
+			if (!Listable(building) || !Has(building, entry.Subcategory)) return false;
 			entry.Position = BuildingsBackend.Place(building, cursor);
 			return true;
 		}
@@ -203,7 +215,7 @@ namespace ATSAccessibility.Map.Scanner {
 		// Any problem, for the line in "all".
 		private static bool Has(Building building, string problem) {
 			if (problem != ScanTaxonomy.All) return HasOne(building, problem);
-			foreach (string one in Problems)
+			foreach (string one in Listed)
 				if (HasOne(building, one)) return true;
 			return false;
 		}
@@ -213,7 +225,7 @@ namespace ATSAccessibility.Map.Scanner {
 			if (problem != ScanTaxonomy.All) text = ProblemText(building, problem);
 			else {
 				var all = new List<string>();
-				foreach (string one in Problems)
+				foreach (string one in Listed)
 					if (HasOne(building, one)) all.Add(ProblemText(building, one));
 				text = string.Join(", ", all);
 			}
