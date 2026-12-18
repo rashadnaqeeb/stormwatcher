@@ -16,7 +16,7 @@ Lost in the game? Press the question mark at any time. It lists every key that w
 
 The easiest way to install is [Loadstone](https://github.com/bradjrenshaw/loadstone), an accessible mod manager for screen reader mods.
 
-1. Download `RashadsAccessMods.exe`, a Loadstone build for my mods, from its **[latest release](https://github.com/rashadnaqeeb/loadstone-registry/releases/latest)** and run it. Windows SmartScreen may warn that the file is unrecognized, because it isn't signed: choose More info, then Run anyway. Use this build: Loadstone's own 0.1.0 release and other Loadstone builds, such as the Darkvision installer, don't list Stormwatcher.
+1. Download `RashadsAccessMods.exe`, a Loadstone build for my mods, from its **[latest release](https://github.com/rashadnaqeeb/loadstone-registry/releases/latest)** and run it. Windows SmartScreen may warn that the file is unrecognized, because it isn't signed: choose More info, then Run anyway.
 2. Choose Stormwatcher in the list of mods and press Install. Loadstone finds your Steam copy of the game on its own. For GOG, Epic or a demo, browse to the game folder.
 3. Press Launch in Loadstone, or start the game the way you usually do.
 
