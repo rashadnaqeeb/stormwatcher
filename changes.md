@@ -8,6 +8,8 @@
 
 ### Bug fixes
 
+- The Queen's Respect, a glade event reward, says how much Reputation it gives. It only said that the Queen praises you.
+
 ### Internal
 
 ## v2.0.0

@@ -200,8 +200,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		/// <summary>An effect in a few words, as its slot shows it: goods and villagers as what they
 		/// are ("6 Tools", "2 Beavers"), a building with what it comes as ("Building Blueprint:
-		/// Cobbler"), reputation as the points, anything else by its name and the amount written on
-		/// its icon ("Reinforced Axes: +35%"), or the name alone.</summary>
+		/// Cobbler"), reputation as the points ("Reputation: 1"), with the name where the reward's
+		/// text does not open with them ("The Queen's Respect, Reputation: 2"), anything else by its
+		/// name and the amount written on its icon ("Reinforced Axes: +35%"), or the name alone.</summary>
 		public static string RewardLine(EffectModel effect) {
 			if (effect == null) return null;
 			string name = effect.DisplayName;
@@ -215,8 +216,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					return GameData.Amount(amount, name); // "2 Villagers", of any species
 				case ReputationEffectModel _:
 					string points = EffectFacts.Sentence(EffectFacts.Try(() => effect.Description));
-					if (!GameData.IsMissing(points)) return points;
-					if (!string.IsNullOrWhiteSpace(amount)) return GameData.Amount(amount, name);
+					if (!GameData.IsMissing(points) && OrderObjectiveRenderer.Says(points, amount)) return points;
+					// The Queen's Respect: its text opens with praise, and the points come after.
+					if (!string.IsNullOrWhiteSpace(amount))
+						return Spoken.Join(name, Loc.T("tooltips.fact", new { label = GameData.Text("Label_Reward_Reputation"), value = amount }));
 					break;
 				case BuildingEffectModel _ when effect.label != null:
 				case ReplaceBuildingEffectModel _ when effect.label != null:
@@ -297,7 +300,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return text.IndexOfAny(new[] { ':', '\uFF1A' }) >= 0 ? Spoken.Join(text, value) : Loc.T("tooltips.fact", new { label = text, value });
 		}
 
-		private static bool Says(string text, string number) =>
+		internal static bool Says(string text, string number) =>
 			text == null || string.IsNullOrEmpty(number)
 			|| System.Text.RegularExpressions.Regex.IsMatch(text, @"(?<!\d)" + System.Text.RegularExpressions.Regex.Escape(number) + @"(?!\d)");
 
