@@ -99,6 +99,8 @@
 	"worldmap.cycleend.new": "New cycle. {cycle}",
 	"_worldmap.cycleend.exp": "Experience towards the next citadel level, in the cycle summary.",
 	"worldmap.cycleend.exp": "Experience: {exp} of {target}",
+	"_worldmap.cycleend.contract_locked": "Said after a seal's switch in the Seal Contracts list of the cycle summary while contracts are not unlocked yet: Bronze Seal, checkbox, on, Locked.",
+	"worldmap.cycleend.contract_locked": "@GameUI_OrdersPopup_Locked Locked",
 
 	"worldmap.resupply.title": "@WorldUI_ModifierRewardsPopup_Header Royal Resupply",
 	"_worldmap.resupply.owed": "How many Royal Resupply rewards the player may still pick.",

@@ -233,15 +233,16 @@ namespace ATSAccessibility.Screens.WorldMap {
 		private static void Contracts(GraphBuilder b, SealContractsPanel panel) {
 			if (panel == null || !GraphBuilderControls.Shown(panel)) return;
 			Begin(b, "contracts", panel);
-			// Until a high enough seal is reforged the game covers the list and says so. The cover is
-			// all that keeps the mouse off the switches, so under it the seals are plain lines.
+			// Until a high enough seal is reforged the game covers the list and says so. The
+			// switches still show which seals are contracted under the cover, which is all that
+			// keeps the mouse off them.
 			bool locked = panel.lockedContent.activeInHierarchy;
 			if (locked) b.Line(panel.trigger, panel.GetTooltipDesc);
 			foreach (var slot in panel.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var seal = slot;
 				if (locked) {
-					b.Line(slot, () => seal.label.text);
+					b.Add(slot.toggle, () => LockedContract(ControlNodes.Toggle(seal.toggle, () => seal.label.text), panel));
 					continue;
 				}
 				b.Toggle(slot.toggle, () => seal.label.text)
@@ -250,6 +251,18 @@ namespace ATSAccessibility.Screens.WorldMap {
 					.WithRefusal(() => seal.IsInteractable() ? null : seal.GetTooltipDesc());
 			}
 			b.PopContext();
+		}
+
+		// A contract switch under the cover: its state and "Locked" in place of "disabled", for the
+		// game greys none of them. Enter says why, as the cover's tooltip does, and clicks nothing.
+		private static NodeVtable LockedContract(NodeVtable node, SealContractsPanel panel) {
+			var parts = new List<NodeAnnouncement>();
+			foreach (var part in node.Announcements)
+				if (part.Kind != AnnouncementKinds.Enabled) parts.Add(part);
+			parts.Add(GraphNodes.ValuePart(() => Loc.T("worldmap.cycleend.contract_locked"), live: false));
+			node.Announcements = parts;
+			node.OnActivate = () => ControlNodes.Refuse(panel.GetTooltipDesc);
+			return node;
 		}
 
 		private static void Unlocks(GraphBuilder b, WorldCycleEndPopup popup) {

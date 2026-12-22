@@ -5,6 +5,7 @@
 ### New features
 
 - The scanner's Needs Attention category leaves out buildings you made inactive.
+- In the cycle summary, the Seal Contracts list says which seals are contracted while contracts are still locked, and says Locked after each. Enter on one says how to unlock contracts.
 
 ### Bug fixes
 
