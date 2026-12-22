@@ -236,7 +236,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			string name = TextUtil.StripRichText(effect.DisplayName);
 			if (GameData.IsMissing(name)) return does;
 			string number = System.Text.RegularExpressions.Regex.Match(TextUtil.StripRichText(EffectFacts.Try(() => effect.GetAmountText())) ?? "", @"\d+").Value;
-			return Spoken.Join(does.Contains(number) ? name : RewardLine(effect), does);
+			// A building effect with words of its own keeps its label: "Biome Effect: Rainwashed Soil".
+			bool labelled = effect is BuildingEffectModel || effect is ReplaceBuildingEffectModel;
+			return Spoken.Join(does.Contains(number) && !labelled ? name : RewardLine(effect), does);
 		}
 	}
 

@@ -132,7 +132,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		/// <summary>What an effect does, on one line, for a list that names it. Null where its short
 		/// name says it all (<see cref="OrderRenderer.RewardLine"/>): goods, villagers, reputation, a
-		/// building.</summary>
+		/// blueprint.</summary>
 		public static string Does(EffectModel model) {
 			switch (model) {
 				case null:
@@ -140,12 +140,23 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				case NewVillagersEffectModel _:
 				case NewRandomVillagersEffectModel _:
 				case ReputationEffectModel _:
-				case BuildingEffectModel _:
-				case ReplaceBuildingEffectModel _:
 					return null;
 			}
-			string text = OneLine(Try(() => model.Description));
+			string raw = Try(() => model.Description);
+			// A blueprint's text is its building's description, long and on the building's own page.
+			// Some building effects have their own words instead (Rainwashed Soil, a biome effect):
+			// those are said.
+			var building = model is BuildingEffectModel gives ? gives.building
+				: model is ReplaceBuildingEffectModel replaces ? replaces.building : null;
+			if (building != null && IsBuildingText(raw, building)) return null;
+			string text = OneLine(raw);
 			return GameData.IsMissing(text) ? null : text;
+		}
+
+		private static bool IsBuildingText(string description, BuildingModel building) {
+			if (string.IsNullOrEmpty(description)) return true;
+			string own = Try(() => building.Description);
+			return !string.IsNullOrEmpty(own) && description.Contains(own);
 		}
 
 		/// <summary>A text's paragraphs as one line.</summary>

@@ -11,6 +11,7 @@
 
 - The Queen's Respect, a glade event reward, says how much Reputation it gives. It only said that the Queen praises you.
 - The Order ready announcement now works for the Seal's orders.
+- Effects that give a building but have their own description, such as the biome effect Rainwashed Soil, read that description in lists. Blueprints still leave out their building's long description.
 
 ### Internal
 
