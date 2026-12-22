@@ -137,7 +137,7 @@ namespace ATSAccessibility.Events {
 					bool old = e.Resumed && !known;
 					known = true;
 					var orders = GameMB.OrdersService;
-					foreach (var order in orders.Orders) {
+					foreach (var (order, name) in ReadyCandidates()) {
 						if (!orders.WasPicked(order) || !orders.CanComplete(order, MB.Settings.GetOrder(order.model))) {
 							ready.Remove(order);
 							continue;
@@ -146,7 +146,7 @@ namespace ATSAccessibility.Events {
 						// An order for stored goods is ready on and off while the goods are used up and made.
 						if (saidAt.TryGetValue(order, out double at) && e.Age - at < 60) continue;
 						saidAt[order] = e.Age;
-						if (!old) e.Say(Named("events.order.ready", OrderName(order)));
+						if (!old) e.Say(Named("events.order.ready", name));
 					}
 				});
 			});
@@ -157,6 +157,24 @@ namespace ATSAccessibility.Events {
 
 		private static string OrderName(OrderState order)
 			=> order != null && order.model.IsNotNone() ? MB.Settings.GetOrder(order.model).displayName.Text : null;
+
+		// The orders that can become ready: the order board's, then the Seal's current stage. The
+		// Seal keeps its orders itself, outside the orders service. Each goes by the name its panel
+		// shows: a Seal order by its part's name, as the Seal's panel pairs parts and orders by index.
+		private static IEnumerable<(OrderState order, string name)> ReadyCandidates() {
+			foreach (var order in GameMB.OrdersService.Orders) yield return (order, OrderName(order));
+			if (GameMB.BuildingsService.Seals.Count == 0) yield break;
+			var seal = GameMB.BuildingsService.Seals.Values.First();
+			if (seal.state.kits == null || seal.IsSealCompleted()) yield break;
+			var kit = seal.GetFirstUncompletedKit();
+			if (kit?.orders == null) yield break;
+			var parts = seal.GetModelFor(kit).parts;
+			for (int i = 0; i < kit.orders.Length; i++) {
+				var order = kit.orders[i];
+				if (order == null) continue;
+				yield return (order, i < parts.Length ? parts[i].displayName.Text : OrderName(order));
+			}
+		}
 
 		// "Order completed: Clay Delivery", or the bare line when the thing has no name.
 		private static string Named(string textKey, string name) {

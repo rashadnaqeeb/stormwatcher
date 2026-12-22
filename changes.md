@@ -9,6 +9,7 @@
 ### Bug fixes
 
 - The Queen's Respect, a glade event reward, says how much Reputation it gives. It only said that the Queen praises you.
+- The Order ready announcement now works for the Seal's orders.
 
 ### Internal
 
