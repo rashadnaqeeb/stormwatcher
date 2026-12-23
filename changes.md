@@ -1,6 +1,14 @@
 # Changelog
 
-## Changes since v2.0.0
+## Changes since v2.0.1
+
+### New features
+
+### Bug fixes
+
+### Internal
+
+## v2.0.1
 
 ### New features
 
@@ -12,8 +20,6 @@
 - The Queen's Respect reward now says how much Reputation it gives.
 - The Order ready announcement now works for the Seal's orders.
 - Biome effects are now properly read when embarking.
-
-### Internal
 
 ## v2.0.0
 
