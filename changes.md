@@ -5,13 +5,13 @@
 ### New features
 
 - The scanner's Needs Attention category leaves out buildings you made inactive.
-- In the cycle summary, the Seal Contracts list says which seals are contracted while contracts are still locked, and says Locked after each. Enter on one says how to unlock contracts.
+- The cycle summary's Seal Contracts list now says which seals are contracted while contracts are locked.
 
 ### Bug fixes
 
-- The Queen's Respect, a glade event reward, says how much Reputation it gives. It only said that the Queen praises you.
+- The Queen's Respect reward now says how much Reputation it gives.
 - The Order ready announcement now works for the Seal's orders.
-- Effects that give a building but have their own description, such as the biome effect Rainwashed Soil, read that description in lists. Blueprints still leave out their building's long description.
+- Biome effects are now properly read when embarking.
 
 ### Internal
 

@@ -72,6 +72,7 @@ Facts that are easy to get wrong:
 
 - Players read `README.md`, `tutorial.md` and the release notes in `changes.md`. When a key or a behaviour changes, change them too. Neither ships with the mod: players read them on GitHub, which the mod menu's Help opens, so they read what is on master.
 - A change players notice gets a line in the top section of `changes.md`.
+- A changelog entry is one sentence, unless it covers several changes. It says only what changed now, never what it did before or why. Add a very brief example only when the change is not obvious. Good: "Biome effects are now properly read when embarking."
 - Releasing is `RELEASE-INSTRUCTIONS.md`, or the `release` skill. Never push, tag or publish without the owner's word.
 - Checking the rules across the codebase: the `audit` skill.
 - Everything written here is read with a screen reader: headings, plain lists, short sentences. No tables and no diagrams.
