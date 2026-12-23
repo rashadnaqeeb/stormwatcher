@@ -56,6 +56,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		private static string NameOf(NeedModel need) =>
 			need.effect != null ? need.effect.displayName.Text : null;
 
+		/// <summary>The description the game's need tooltips show, with its colours in words.</summary>
+		internal static string Description(NeedModel need) =>
+			need.presentation != null ? Availability.Say(need.Description) : need.effect.description.Text;
+
 		public override string Name(object thing) {
 			var need = Model(thing, out _);
 			return need != null ? NameOf(need) : null;
@@ -81,7 +85,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var served = ServedIn(need);
 			var named = new List<object>(served);
 			if (good != null) named.Add(good);
-			doc.Text(need.presentation != null ? Availability.Say(need.Description) : need.effect.description.Text, named);
+			doc.Text(Description(need), named);
 			var linked = new HashSet<object>();
 			foreach (var line in doc.Lines)
 				foreach (var link in line.Links) linked.Add(link.Thing);

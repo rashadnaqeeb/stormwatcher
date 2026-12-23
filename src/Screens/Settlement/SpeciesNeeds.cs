@@ -24,11 +24,12 @@ namespace ATSAccessibility.Screens.Settlement {
 			return needs;
 		}
 
-		/// <summary>A cell for each of the species' needs, read as its details page lists them.</summary>
+		/// <summary>A cell for each of the species' needs, read as its details page lists them,
+		/// then the need's description from its tooltip.</summary>
 		public static IEnumerable<NodeVtable> Cells(RaceModel race) {
 			foreach (NeedModel need in Of(race)) {
 				NeedModel shown = need;
-				var cell = GraphNodes.Text(() => SpeciesRenderer.NeedLine(race, shown));
+				var cell = GraphNodes.Text(() => Spoken.Join(SpeciesRenderer.NeedLine(race, shown), Described(shown)));
 				cell.OnDetails = Details.Of(new RaceNeed(race, shown));
 				yield return cell;
 			}
@@ -53,7 +54,8 @@ namespace ATSAccessibility.Screens.Settlement {
 			return shared;
 		}
 
-		/// <summary>A shared need's cell: the need, then how many of each species have it met.</summary>
+		/// <summary>A shared need's cell: the need, then how many of each species have it met, then
+		/// its description, which is the same for every species.</summary>
 		public static NodeVtable SharedCell(NeedModel need, List<RaceModel> have) {
 			var cell = GraphNodes.Text(() => {
 				var parts = new List<string> { need.DisplayName };
@@ -63,10 +65,13 @@ namespace ATSAccessibility.Screens.Settlement {
 						population = GameMB.VillagersService.GetRaceAmount(race.Name),
 						species = race.pluralName.Text,
 					}));
-				return string.Join(", ", parts);
+				parts.Add(Described(need));
+				return Spoken.Join(parts);
 			});
 			cell.OnDetails = Details.Of(need);
 			return cell;
 		}
+
+		private static string Described(NeedModel need) => need.effect != null ? NeedRenderer.Description(need) : null;
 	}
 }
