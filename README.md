@@ -452,7 +452,7 @@ Ctrl+M opens the mod menu from anywhere. Settings are saved as soon as you chang
 
 Speech is set to Automatic, which uses your screen reader, but you can choose another voice. The rest covers what is announced, the map, the scanner and menu behaviour.
 
-Key Bindings lists the keys you can change. Enter sets a new one, and Backspace adds another, clears it or resets it. The menu keys other than F2, the map arrows, the scanner's Page keys, the numbered bookmarks and the event history keys are fixed.
+Key Bindings lists the keys you can change. Enter sets a new one, and Backspace adds another, clears it or resets it. The menu keys other than F2, the map arrows, the numbered bookmarks and the event history keys are fixed.
 
 ### Rashad Hates Treeviews Mode
 

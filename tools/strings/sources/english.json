@@ -969,6 +969,7 @@
   "5c17050165a26b5d": "{count} east",
   "5c1df39b8c00c0a8": "Purchased {name}",
   "5c2a98182c42f2ed": "No glade events with workers",
+  "5c459c57394113ed": "Scanner: previous category",
   "5c493c4a18b187ef": "{amount} in storage, highest {max}, lowest {min} over 30 minutes",
   "5c5b89d2fddf274c": {
     "one": "{count} Frog House",
@@ -1048,6 +1049,7 @@
     "one": "{count} Human House",
     "other": "{count} Human Houses"
   },
+  "64bc94cd1b98745e": "Scanner: previous instance of the item",
   "64e605d8ba678918": "southeast",
   "6504589ac6619174": "Ingredient: {goods}",
   "65123ca4f9fa43ff": "{goods} in storage, {cysts}",
@@ -1434,6 +1436,7 @@
     "other": "{count} Obelisks"
   },
   "8d7d3a1328cf57a5": "Entrance {way}, faces {side}",
+  "8d927ad30498bfa3": "Scanner: next subcategory",
   "8dc2b50f0b25137d": "Variant {number}",
   "8dc9b4121f1ad1e1": {
     "one": "{glade}, {count} tree deep",
@@ -1540,6 +1543,7 @@
     "other": "{text} ({count} times)"
   },
   "99af6606ff9d6cd5": "Menu",
+  "99c2e311e57951fe": "Scanner: previous item",
   "99fddfb64bf27c70": "Move up or down the list",
   "9a1893e0c1b8bdc6": "{count} {cysts}, +{rate} per minute, {percent} by end of storm",
   "9a2e1f2d2519b988": "Marked",
@@ -1828,6 +1832,7 @@
   "b2e5773c04cd5024": "Buys: {goods}",
   "b30b5c95d6007a98": "Woodcutters",
   "b329ff7877fe5dfa": "needs a geyser",
+  "b33ae354c87430f2": "Scanner: next category",
   "b33cc30a99fdc6fd": "Revealed Locations",
   "b353c86ecca83ccd": "leaving",
   "b38ae2c5b84529e8": "Average",
@@ -2336,6 +2341,7 @@
     "one": "{count} Dark Gate",
     "other": "{count} Dark Gates"
   },
+  "e595f4bfb27e0df0": "Scanner: next instance of the item",
   "e5a22e83dd570584": {
     "one": "{count} Harpy House",
     "other": "{count} Harpy Houses"
@@ -2553,6 +2559,7 @@
   "f95fe4815b80f8a8": "rewards: {count}",
   "f97e9da0e3b879f0": "Other",
   "f98dc6b2abf96d96": "Only villagers who aren't assigned to a building can build structures. Press {remove} on a worker in the building panel to make them a builder.",
+  "f9a33d5112d609a8": "Scanner: previous subcategory",
   "f9f4bf89d678ccdd": "Open cycle summary",
   "fa074c82253431bb": {
     "one": "{count} Copper Bar",
@@ -2583,6 +2590,7 @@
   "fbb3f78ce5fd1204": "Not enough {name}, {amount} in storage",
   "fbb779d2526e1d26": "Open what is on the tile",
   "fc33f73246f48295": "City",
+  "fc35abec7c978427": "Scanner: next item",
   "fc426c78a4ed9aee": {
     "one": "{count} farm field",
     "other": "{count} farm fields"

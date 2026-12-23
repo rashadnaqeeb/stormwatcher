@@ -6,6 +6,9 @@
 
 ### Bug fixes
 
+- The species list on V now reads each need's description after its numbers.
+- The scanner's Page keys can be changed in Key Bindings again.
+
 ### Internal
 
 ## v2.0.1
