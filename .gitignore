@@ -34,3 +34,6 @@ nul
 
 # Staged build output (what tools/rig/deploy.sh copies)
 build/
+
+# macOS Finder view settings
+.DS_Store
