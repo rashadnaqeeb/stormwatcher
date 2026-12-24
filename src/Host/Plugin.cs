@@ -12,7 +12,7 @@ namespace ATSAccessibility {
 	public static class Main {
 		public const string Guid = "com.accessibility.ats";
 		public const string Name = "Stormwatcher";
-		public const string Version = "2.0.1";
+		public const string Version = "2.0.2";
 
 		public static ModLogger Log;
 

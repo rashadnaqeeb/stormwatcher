@@ -1,6 +1,14 @@
 # Changelog
 
-## Changes since v2.0.1
+## Changes since v2.0.2
+
+### New features
+
+### Bug fixes
+
+### Internal
+
+## v2.0.2
 
 ### New features
 
@@ -13,8 +21,6 @@
 ### Bug fixes
 
 - The scanner's Page keys can be changed in Key Bindings.
-
-### Internal
 
 ## v2.0.1
 
