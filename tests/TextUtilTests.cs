@@ -165,6 +165,15 @@ namespace ATSAccessibility.Tests {
 		public void WhatAnEffectDoesComesBeforeTheFlavour(string text, string rest) => Assert.Equal(rest, TextUtil.FirstSentenceLast(text));
 
 		[Theory]
+		[InlineData("Sign contract (<color=#00D4FF>win with trade routes</color>, <color=#00FF15>gain 10 Amber</color>)", "Sign contract")]
+		[InlineData("\uacc4\uc57d \uccb4\uacb0(\uad50\uc5ed\ub85c)", "\uacc4\uc57d \uccb4\uacb0")]
+		[InlineData("\u7b7e\u7f72\u5408\u540c\uff08\u8d38\u6613\uff09", "\u7b7e\u7f72\u5408\u540c")]
+		[InlineData("Ignore", "Ignore")]
+		[InlineData("(all of it)", "(all of it)")]
+		[InlineData(null, null)]
+		public void AChoiceIsNamedWithoutItsTermsInBrackets(string text, string name) => Assert.Equal(name, TextUtil.BeforeBrackets(text));
+
+		[Theory]
 		[InlineData("<u><b>Condition:</b></u>", true)]
 		[InlineData("<b>HUD Shortcuts</b>:", true)]
 		[InlineData("<b>Wood</b> is needed", false)]

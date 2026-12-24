@@ -90,9 +90,10 @@ namespace ATSAccessibility.Screens.WorldMap {
 	}
 
 	/// <summary>
-	/// A world map event (WorldEventPopup): its story, then one button per decision. A decision
-	/// the player cannot take says the game's own reason. Space on a decision reads what it costs
-	/// and what it gives.
+	/// A world map event (WorldEventPopup): its story, then one button per decision. The button's
+	/// text sums the terms up in brackets and leaves out numbers and limits, so the decision is read
+	/// with its tooltip's full terms in their place. They come from the event and not the tooltip,
+	/// which on a decision the player cannot take shows only the reason. Enter on one says it too.
 	/// </summary>
 	public sealed class WorldEventScreen: PopupScreen<WorldEventPopup> {
 		public WorldEventScreen() : base(title: p => p.nameText, close: p => p.hideButton) { }
@@ -104,13 +105,20 @@ namespace ATSAccessibility.Screens.WorldMap {
 			b.Text(popup.description);
 			foreach (var decision in popup.buttons) {
 				if (!GraphBuilderControls.Shown(decision)) continue;
-				b.Button(decision.button, () => decision.text.text)
+				b.Button(decision.button, () => TextUtil.BeforeBrackets(decision.text.text))
+					.WithValue(() => Terms(decision), live: false)
 					.WithControlDetails(decision.trigger)
 					.WithRefusal(() => decision.model != null && !decision.model.CanExecute(decision.index)
 						? decision.model.GetExecutionBlockReason(decision.index)
 						: null);
 			}
 		}
+
+		// The condition, then the reward: sentences of the game's, and an event may lack either.
+		private static string Terms(WorldEventDecisionButton decision)
+			=> decision.model == null ? null
+				: (decision.model.GetLogicTooltipDescForOption(decision.index) + " "
+					+ decision.model.GetRewardTooltipDescForOption(decision.index)).Trim();
 	}
 
 	/// <summary>What a world event's decision came to (WorldEventRewardsPopup): the outcome and the

@@ -235,6 +235,16 @@ namespace ATSAccessibility {
 		/// in any language's form of it. Null for null.</summary>
 		public static string WithoutColon(string s) => s?.TrimEnd(' ', '\u00a0', ':', '\uff1a');
 
+		/// <summary>The part of a game string before its first bracket ("Sign contract" of "Sign
+		/// contract (win with trade routes)"), or all of it when there is none or it comes first.</summary>
+		public static string BeforeBrackets(string s) {
+			int bracket = s?.IndexOfAny(Brackets) ?? -1;
+			string before = bracket > 0 ? s.Substring(0, bracket).TrimEnd() : "";
+			return before.Length > 0 ? before : s;
+		}
+
+		private static readonly char[] Brackets = { '(', '\uff08' };
+
 		/// <summary>Whether a text says a name as whole words, ignoring case ("Wood" is not said
 		/// by "Woodcutters").</summary>
 		public static bool SaysName(string text, string name) => IndexOfName(text, name) >= 0;
