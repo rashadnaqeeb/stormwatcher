@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "De tempos em tempos, a Rainha oferecerá poderosos pilares. Pressione {next} até {stop}, depois {press} em Pilares a escolher.",
   "guidance.alert.hostility": "A alta hostilidade da floresta durante a tempestade vai acabar com a Determinação do seu povo. Para reduzir a Hostilidade, remova lenhadores, sacrifique combustível na Lareira Antiga ou construa mais lareiras. Para saber as fontes de Hostilidade, pressione {go} no mapa, depois {details} em Hostilidade da Floresta.",
   "guidance.good.scrolls": "Materiais de serviço usados para Educação. Indisponível neste tutorial. Pressione {press} neste material, no Evento de Clareira, para trocar para outro recurso.",
+  "guidance.shortcuts.intro": "Esses são alguns atalhos úteis que todo Desbravador deve conhecer. Os atalhos de teclado podem ser alterados no menu do mod.",
+  "guidance.shortcuts.tree": "{press} em uma árvore",
+  "guidance.shortcuts.single_tree": "Marcar ou desmarcar uma única árvore",
+  "guidance.shortcuts.marked_tree": "{press} em uma árvore marcada",
+  "guidance.shortcuts.destroy_unasked": "Destruir sem perguntar",
+  "guidance.shortcuts.engines_all": "Parar todos os Motores de Chuva da colônia",
+  "guidance.shortcuts.corruption": "{keys} em Corrupção, em {stop}",
+  "guidance.shortcuts.hold.all": "Segure {key} enquanto muda uma prioridade para mudá-la em todos deste tipo.",
+  "guidance.shortcuts.hold.limit": "Segure {key} enquanto muda uma prioridade no mapa para colocá-la no mínimo ou no máximo.",
+  "guidance.shortcuts.hold.large": "Segure {key} enquanto muda um número para mudá-lo em passos maiores.",
+  "guidance.shortcuts.hold.five": "Segure {key} enquanto muda um número para mudá-lo de 5 em 5, onde o jogo permitir.",
   "guidance.intro.title": "Introdução",
   "guidance.bind.tutorial.repeat": "Repetir a instrução do tutorial"
 }

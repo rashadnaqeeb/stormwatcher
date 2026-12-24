@@ -100,5 +100,5 @@
   "events.history": "事件",
   "events.history.no_place": "沒有位置",
   "events.bind.line": "上一個或下一個事件",
-  "events.bind.jump": "將游標移到事件位置"
+  "events.bind.jump": "將游標移到最新事件，或用 Alt+向上鍵 或 Alt+向下鍵 選取的事件"
 }

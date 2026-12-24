@@ -61,6 +61,7 @@ namespace ATSAccessibility.Map.Tools {
 	/// Choosing trees to mark or to unmark. Rectangle first: Space on one corner, Space on the
 	/// other, any tiles, and every tree between them that the mode applies to is selected. Then, or after Tab, tree
 	/// by tree with Space. Enter applies the selection; with one corner set, the cursor is the other.
+	/// Ctrl+Enter applies it without the trees on the edge of glades.
 	/// Nothing in the game changes before Enter.
 	/// </summary>
 	internal sealed class TreeMarkMode: MapMode {
@@ -103,6 +104,9 @@ namespace ATSAccessibility.Map.Tools {
 			switch (actionKey) {
 				case ModeKeys.Place: _edgeAsked = false; Select(); return true;
 				case ModeKeys.Finish: Apply(); return true;
+				case ModeKeys.FinishNoEdge:
+					if (!_unmark) Apply(excludeEdge: true);
+					return true;
 				case ModeKeys.Toggle: _edgeAsked = false; SwitchKind(); return true;
 				case ModeKeys.All:
 					_edgeAsked = false;
@@ -194,11 +198,14 @@ namespace ATSAccessibility.Map.Tools {
 				: Loc.T("maptools.trees.all.none"));
 		}
 
-		private void Apply() {
+		// With excludeEdge the trees on a glade's edge are left out, as the game's brush does with its
+		// Ctrl held (HarvestAreaSelector.IsNoEdgeMode).
+		private void Apply(bool excludeEdge = false) {
 			// A rectangle still open ends at the cursor. It stays open behind the question about the
 			// glade edge, so another corner can be chosen instead.
 			var chosen = new HashSet<Vector2Int>(_selected);
 			if (_corner != null) chosen.UnionWith(Between(_corner.Value, SettlementMap.Cursor.Position));
+			if (excludeEdge) chosen.RemoveWhere(position => TreeMarking.TreeAt(position)?.State.isGladeEdge == true);
 			if (chosen.Count == 0) {
 				MapToolsRegistration.Say(Loc.T("maptools.trees.nothing"));
 				return;

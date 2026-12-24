@@ -104,5 +104,5 @@
   "events.history": "Ereignisse",
   "events.history.no_place": "Kein Ort",
   "events.bind.line": "Vorheriges oder nächstes Ereignis",
-  "events.bind.jump": "Cursor zum Ort des Ereignisses bewegen"
+  "events.bind.jump": "Cursor zum neuesten Ereignis oder zu dem mit Alt+Pfeil auf oder Alt+Pfeil ab ausgewählten"
 }

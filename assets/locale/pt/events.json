@@ -104,5 +104,5 @@
   "events.history": "Eventos",
   "events.history.no_place": "Sem local",
   "events.bind.line": "Evento anterior ou seguinte",
-  "events.bind.jump": "Mover o cursor até o local do evento"
+  "events.bind.jump": "Mover o cursor até o evento mais recente, ou até o escolhido com Alt+Seta acima ou Alt+Seta abaixo"
 }

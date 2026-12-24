@@ -117,5 +117,6 @@
 	"events.history": "Events",
 	"events.history.no_place": "No location",
 	"events.bind.line": "Previous or next event",
-	"events.bind.jump": "Move cursor to the event's location"
+	"_events.bind.jump": "The two keys cannot be changed by the player. Write them as common.key.alt, UpArrow and DownArrow name them.",
+	"events.bind.jump": "Move cursor to the newest event, or the one selected with Alt+Up or Alt+Down"
 }

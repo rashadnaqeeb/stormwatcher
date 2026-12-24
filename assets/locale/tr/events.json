@@ -101,5 +101,5 @@
   "events.history": "Olaylar",
   "events.history.no_place": "Konum yok",
   "events.bind.line": "Önceki veya sonraki olay",
-  "events.bind.jump": "İmleci olayın yerine götür"
+  "events.bind.jump": "İmleci en yeni olaya veya Alt+Yukarı ok ya da Alt+Aşağı ok ile seçilen olaya götür"
 }

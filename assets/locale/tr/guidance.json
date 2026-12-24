@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "Zaman zaman Kraliçe sana güçlü mihenk taşları sunacak. {stop} bölümüne gelene kadar {next} tuşuna, sonra Mihenk Taşları üzerinde {press} tuşuna bas.",
   "guidance.alert.hostility": "Fırtına mevsimi boyunca Ormanın sahip olduğu Yüksek Düşmanlık seviyesi, halkının Memnuniyet seviyesini dibe çeker. Düşmanlık seviyesini azaltmak için ormana atadığın oduncularını geri çek, Kadim Ocak'ta adaklık ürün kullan veya ilave ocaklar inşa et. Düşmanlık kaynaklarını öğrenmek için haritada {go} tuşuna, sonra Ormanın Düşmanlığı üzerinde {details} tuşuna bas.",
   "guidance.good.scrolls": "Eğitimde kullanılan hizmet ürünleri, bu öğreticide kullanılamaz. Başka bir kaynağa geçmek için kayran hadisesinde bu ürünün üzerinde {press} tuşuna bas.",
+  "guidance.shortcuts.intro": "İşte her valinin bilmesi gereken bazı yararlı kısayol tuşları. Tuş atamaları mod menüsünden değiştirilebilir.",
+  "guidance.shortcuts.tree": "Bir ağaçta {press}",
+  "guidance.shortcuts.single_tree": "Tek bir ağacı işaretle veya işaretini kaldır",
+  "guidance.shortcuts.marked_tree": "İşaretli bir ağaçta {press}",
+  "guidance.shortcuts.destroy_unasked": "Sormadan yık",
+  "guidance.shortcuts.engines_all": "Yerleşimdeki tüm Yağmur Motorlarını durdur",
+  "guidance.shortcuts.corruption": "{stop} bölümündeki Çürüme üzerinde {keys}",
+  "guidance.shortcuts.hold.all": "Bu türdeki her şeyin önceliğini değiştirmek için öncelik değiştirirken basılı tut: {key}",
+  "guidance.shortcuts.hold.limit": "Haritada önceliği en düşük veya en yüksek yapmak için öncelik değiştirirken basılı tut: {key}",
+  "guidance.shortcuts.hold.large": "Bir sayıyı daha büyük adımlarla değiştirmek için sayıyı değiştirirken basılı tut: {key}",
+  "guidance.shortcuts.hold.five": "Bir sayıyı oyunun izin verdiği yerlerde 5'er değiştirmek için sayıyı değiştirirken basılı tut: {key}",
   "guidance.intro.title": "İntro",
   "guidance.bind.tutorial.repeat": "Öğreticinin yönergesini tekrarla"
 }

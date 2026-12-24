@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "Jednou za čas ti královna nabídne významné milníky. Tiskni {next}, dokud neuslyšíš {stop}, potom stiskni {press} na položce Milníky.",
   "guidance.alert.hostility": "Vysoká nevraživost lesa během bouře bude mít tvrdý dopad na odhodlání tvých vesničanů. Nevraživost snížíš tak, že odvoláš dřevorubce, obětuješ palivo v prastarém krbu nebo postavíš dodatečné krby. Zdroje nevraživosti zjistíš, když stiskneš {go} na mapě a potom {details} na položce Nevraživost lesa.",
   "guidance.good.scrolls": "Zboží služeb, které se používá ke vzdělání. V této výuce není dostupné. V události háje na něm stiskni {press} a přepni na jinou surovinu.",
+  "guidance.shortcuts.intro": "Zde je pár užitečných zkratek, které by měl znát každý místokrál. Přiřazení kláves si můžeš změnit v nabídce modu.",
+  "guidance.shortcuts.tree": "{press} na stromu",
+  "guidance.shortcuts.single_tree": "Označit jeden strom nebo zrušit jeho označení",
+  "guidance.shortcuts.marked_tree": "{press} na označeném stromu",
+  "guidance.shortcuts.destroy_unasked": "Zbourat bez ptaní",
+  "guidance.shortcuts.engines_all": "Zastavit všechny dešťové motory v osadě",
+  "guidance.shortcuts.corruption": "{keys} na položce Nákaza v části {stop}",
+  "guidance.shortcuts.hold.all": "Podrž {key} při změně priority, aby se změnila u všeho stejného typu.",
+  "guidance.shortcuts.hold.limit": "Podrž {key} při změně priority na mapě, aby se nastavila na nejnižší nebo nejvyšší.",
+  "guidance.shortcuts.hold.large": "Podrž {key} při změně čísla, aby se měnilo po větších krocích.",
+  "guidance.shortcuts.hold.five": "Podrž {key} při změně čísla, aby se měnilo po 5, kde to hra dovoluje.",
   "guidance.intro.title": "Úvod",
   "guidance.bind.tutorial.repeat": "Zopakovat pokyn výuky"
 }

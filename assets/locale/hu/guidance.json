@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "A Királynő időnként erős sarokköveket kínál neked. Lépkedj ezzel: {next}, amíg ezt nem hallod: {stop}, majd {press} ezen a soron: Sarokkövek.",
   "guidance.alert.hostility": "Az erdő hatalmas Fenyegetése a vihar során lemorzsolja a nép Eltökéltségét. A Fenyegetés csökkentéséhez hívj vissza favágókat, áldozz tüzelőt az Ősi Tűzhelyben, vagy építs további Tűzhelyeket. A Fenyegetés forrásai: {go} a térképen, majd {details} ezen a soron: Az erdő Fenyegetése.",
   "guidance.good.scrolls": "Oktatáshoz használt szolgáltatási cikkek. Nem elérhető ebben az oktatóanyagban. Átváltás egy másik nyersanyagra: {press} ezen az árun a tisztáseseménynél.",
+  "guidance.shortcuts.intro": "Íme néhány hasznos gyorsbillentyű, amit minden helytartónak ismernie kell. A billentyűkiosztás megváltoztatható a mod menüjében.",
+  "guidance.shortcuts.tree": "{press} egy fán",
+  "guidance.shortcuts.single_tree": "Egyetlen fa megjelölése vagy a jelölés törlése",
+  "guidance.shortcuts.marked_tree": "{press} egy megjelölt fán",
+  "guidance.shortcuts.destroy_unasked": "Lerombolás kérdés nélkül",
+  "guidance.shortcuts.engines_all": "A település összes esőmotorjának leállítása",
+  "guidance.shortcuts.corruption": "{keys} a Rontás soron, itt: {stop}",
+  "guidance.shortcuts.hold.all": "Hosszan {key}, miközben egy prioritást módosítasz, hogy minden ilyennél módosítsd.",
+  "guidance.shortcuts.hold.limit": "Hosszan {key}, miközben a térképen módosítasz egy prioritást, hogy a legalacsonyabbra vagy a legmagasabbra állítsd.",
+  "guidance.shortcuts.hold.large": "Hosszan {key}, miközben egy számot módosítasz, hogy nagyobb lépésekben módosítsd.",
+  "guidance.shortcuts.hold.five": "Hosszan {key}, miközben egy számot módosítasz, hogy ötösével módosítsd, ahol a játék engedi.",
   "guidance.intro.title": "Intró",
   "guidance.bind.tutorial.repeat": "Oktatójáték utasításának megismétlése"
 }

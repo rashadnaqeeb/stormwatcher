@@ -101,5 +101,5 @@
   "events.history": "出来事",
   "events.history.no_place": "場所なし",
   "events.bind.line": "前または次の出来事",
-  "events.bind.jump": "出来事の場所へカーソルを移動"
+  "events.bind.jump": "最新の出来事、またはオルト+上矢印かオルト+下矢印で選んだ出来事の場所へカーソルを移動"
 }

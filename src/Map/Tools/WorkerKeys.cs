@@ -16,7 +16,8 @@ namespace ATSAccessibility.Map.Tools {
 	///
 	/// - W: the workers of the building under the cursor.
 	/// - Right and Left bracket: choose the species the next "add worker" uses.
-	/// - Shift+Right bracket and Shift+Left bracket: add a worker of that species, remove one.
+	/// - Shift+Right bracket and Shift+Left bracket: add a worker of that species, remove one. With
+	/// Ctrl as well: fill every empty slot with that species, remove every worker.
 	/// The brackets act only on a building that takes workers, and work in its panel too. Priorities are
 	/// <see cref="MapPriority"/>'s keys.
 	/// - Period and Comma: jump to the next and previous building that takes workers now.
@@ -51,6 +52,10 @@ namespace ATSAccessibility.Map.Tools {
 				.HelpAs("maptools.bind.workerChange").AddBinding(Key.RightBracket, shift: true);
 			keys.Register("settlement.tools.workerRemove", "maptools.bind.workerRemove", () => Bracket(-1, true))
 				.HelpAs("maptools.bind.workerChange").AddBinding(Key.LeftBracket, shift: true);
+			keys.Register("settlement.tools.workerAddAll", "maptools.bind.workerAddAll", () => Bracket(+1, true, all: true))
+				.HelpAs("maptools.bind.workerChangeAll").AddBinding(Key.RightBracket, ctrl: true, shift: true);
+			keys.Register("settlement.tools.workerRemoveAll", "maptools.bind.workerRemoveAll", () => Bracket(-1, true, all: true))
+				.HelpAs("maptools.bind.workerChangeAll").AddBinding(Key.LeftBracket, ctrl: true, shift: true);
 			keys.Register("settlement.tools.workplaceNext", "maptools.bind.workplaceNext", () => CycleBuilding(+1))
 				.HelpAs("maptools.bind.workplaceEither").AddBinding(Key.Period);
 			keys.Register("settlement.tools.workplacePrevious", "maptools.bind.workplacePrevious", () => CycleBuilding(-1))
@@ -84,16 +89,17 @@ namespace ATSAccessibility.Map.Tools {
 			MapToolsRegistration.Say(building == null ? Loc.T("maptools.workers.no_building") : SummaryOf(building));
 		}
 
-		// A bracket: the species (alone) or a worker (with Shift), on a building that takes workers.
+		// A bracket: the species (alone), a worker (with Shift) or all of them (with Ctrl and Shift),
+		// on a building that takes workers.
 		// Elsewhere it says why not and does nothing: priorities have their own keys.
-		private static void Bracket(int direction, bool shift) {
+		private static void Bracket(int direction, bool shift, bool all = false) {
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return;
-			Bracket(tile.VisibleBuilding, direction, shift);
+			Bracket(tile.VisibleBuilding, direction, shift, all);
 		}
 
 		/// <summary>The same keys in a building's panel, on the building it shows.</summary>
-		internal static void Bracket(Building building, int direction, bool shift) {
+		internal static void Bracket(Building building, int direction, bool shift, bool all = false) {
 			string refusal = Refusal(building);
 			if (refusal != null) {
 				MapToolsRegistration.Say(refusal);
@@ -103,7 +109,7 @@ namespace ATSAccessibility.Map.Tools {
 				CycleSpecies(direction, building);
 				return;
 			}
-			MapToolsRegistration.Say(direction > 0 ? AddWorker(building) : RemoveWorker(building));
+			MapToolsRegistration.Say(direction > 0 ? AddWorkers(building, all) : all ? RemoveAllWorkers(building) : RemoveWorker(building));
 		}
 
 		// ---- the summary ----
@@ -288,16 +294,18 @@ namespace ATSAccessibility.Map.Tools {
 
 		// BuildingWorkerSlot.OnClick on the first empty slot, with the chosen species already picked:
 		// TryAssign checks for a free villager of that species (a failed sound if none), then
-		// AssaignRace sets the profession of the villager the game would choose.
-		private static string AddWorker(Building building) {
+		// AssaignRace sets the profession of the villager the game would choose. For all, what
+		// AssaignAllEmptyWith does: the same in each empty slot while the species has free villagers.
+		// The game waits a quarter of a second between them; here they go at once, so that the answer
+		// can name them all.
+		private static string AddWorkers(Building building, bool all) {
 			string refusal = Refusal(building);
 			if (refusal != null) return refusal;
 			var production = (ProductionBuilding)building;
-			int slot = -1;
-			for (int i = 0; i < production.Workplaces.Length; i++) {
-				if (production.IsWorkplaceFree(i)) { slot = i; break; }
-			}
-			if (slot < 0) return Loc.T("maptools.workers.full");
+			var slots = new List<int>();
+			for (int i = 0; i < production.Workplaces.Length; i++)
+				if (production.IsWorkplaceFree(i)) slots.Add(i);
+			if (slots.Count == 0) return Loc.T("maptools.workers.full");
 
 			var race = ChosenSpecies();
 			if (race == null) return Loc.T("maptools.workers.no_free");
@@ -307,12 +315,19 @@ namespace ATSAccessibility.Map.Tools {
 				return Loc.T("maptools.workers.no_free_species", new { species });
 			}
 			var villagers = GameMB.VillagersService;
-			var villager = villagers.GetDefaultProfessionVillager(race.Name, production);
-			if (villager == null) return Loc.T("maptools.workers.assign_failed");
-			villagers.SetProfession(villager, production.Profession, production, slot);
-
-			if (!(ActorOf(production.Workers[slot]) is Villager assigned)) return Loc.T("maptools.workers.assign_failed");
-			return Loc.T("maptools.workers.assigned", new { name = NameOf(assigned), species });
+			var names = new List<string>();
+			foreach (int slot in all ? slots : slots.GetRange(0, 1)) {
+				if (FreeOf(race) <= 0) break;
+				var villager = villagers.GetDefaultProfessionVillager(race.Name, production);
+				if (villager == null) break;
+				villagers.SetProfession(villager, production.Profession, production, slot);
+				if (!(ActorOf(production.Workers[slot]) is Villager assigned)) break;
+				names.Add(NameOf(assigned));
+			}
+			if (names.Count == 0) return Loc.T("maptools.workers.assign_failed");
+			string line = Loc.T("maptools.workers.assigned", new { name = string.Join(", ", names), species });
+			// The species may have run out before the slots did: say how full the building is now.
+			return all ? line + ". " + Loc.T("maptools.workers.count", new { count = production.CountWorkers(), max = production.Workplaces.Length }) : line;
 		}
 
 		// BuildingWorkerSlot.OnRightClick on one slot: a slot held by an automaton refuses
@@ -341,6 +356,24 @@ namespace ATSAccessibility.Map.Tools {
 			GameMB.VillagersService.ReleaseFromProfession(target);
 			MB.SoundsManager.PlayButtonSound();
 			return Loc.T("maptools.workers.removed", new { name });
+		}
+
+		// BuildingWorkerSlot.OnRightClick with the game's "more" key held (UnassaignAll): every
+		// villager is released, and automatons stay.
+		private static string RemoveAllWorkers(Building building) {
+			string refusal = Refusal(building);
+			if (refusal != null) return refusal;
+			var production = (ProductionBuilding)building;
+			var names = new List<string>();
+			foreach (int id in production.Workers)
+				if (ActorOf(id) is Villager villager && !villager.IsBoundToWorkplace) names.Add(NameOf(villager));
+			if (names.Count == 0) {
+				MB.SoundsManager.PlayFailedSound();
+				return Loc.T("maptools.workers.no_workers");
+			}
+			production.UnassaignAllWorkers();
+			MB.SoundsManager.PlayButtonSound();
+			return Loc.T("maptools.workers.removed", new { name = string.Join(", ", names) });
 		}
 
 		private static string NameOf(Villager villager) {

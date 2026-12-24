@@ -119,6 +119,7 @@
     "other": "{count} Royal Treasure Stags"
   },
   "0ccab61f677d1994": "traveling",
+  "0d26bb22209c7026": "Mark or unmark a single tree",
   "0d43944b7f1c28fc": "Upgrade {building} to level {level}",
   "0d43a95a41c551d9": "Previous species",
   "0d4fc4a78d3706ed": "table",
@@ -249,6 +250,10 @@
   "1905fe3f9f8f3277": {
     "one": "{count} Kiln",
     "other": "{count} Kilns"
+  },
+  "191530615aad406e": {
+    "one": "{building} shelter space under construction",
+    "other": "{building} shelter spaces under construction"
   },
   "1917913444e89442": "{category}: Default",
   "193039a4d2b9e832": {
@@ -526,6 +531,7 @@
   "339904e5a9ae55a8": "Seal Candidates",
   "33b93476cf597a33": "Time",
   "33fb9171095b9b43": "Blueprints, {count} remaining",
+  "3450286e4ba2ba66": "Move cursor to the newest event, or the one selected with Alt+Up or Alt+Down",
   "34c4037fc71c9eec": "Vote in progress",
   "34ca0e76608842ff": "Group",
   "34e2bcaaee4c0e64": "{residents}/{capacity} residents",
@@ -545,6 +551,7 @@
   "361e48d0308f20e3": "end",
   "367d0987e0d97785": "Forest mysteries: {positive} positive, {negative} negative",
   "36c79c5944604d98": "due {season}, year {year}, {time} left",
+  "36d5081f52016303": "Stop all Rain Engines in the settlement",
   "36dde745cd4db015": "Forbidden glade revealed",
   "372df3a21e2e81ed": {
     "one": "{count} Blood Flower",
@@ -660,6 +667,7 @@
     "other": "{count} Flour"
   },
   "415ed7340303958f": "not running",
+  "41625ad59c59aa7e": "{press} on a tree",
   "41de0c3003d94a82": "Available to spend",
   "420b1c381c708681": "Double Quote",
   "427261729f994321": {
@@ -682,6 +690,7 @@
     "other": "{count} Sparkdew"
   },
   "44874eb870e71d9f": "Quick summary",
+  "448df7babefce864": "Here are some useful shortcuts every viceroy should know. Keybinds can be changed in the mod menu.",
   "44b858fbcc6dc1e9": {
     "one": "{count} Fishmen Cave",
     "other": "{count} Fishmen Caves"
@@ -710,7 +719,6 @@
   },
   "4610cad515389634": "Text field",
   "4637d3572e1bb749": "Citadel resources from any world map menu",
-  "465145f16e6eeb50": "{building} shelter places under construction",
   "4657912180d34c7f": "Needed by: {species}",
   "4659cc046ab88b65": {
     "one": "{count} Fallen Fox Scouts",
@@ -936,6 +944,7 @@
   "58edd73d84a5fe31": "Scanner: details of entry",
   "58f5e6fbc5cb399e": "no change until map edge",
   "5918a52c57299daa": "Current level",
+  "59a4dbef1868ed22": "{press} on a marked tree",
   "5a00cbb49a5a24f8": {
     "one": "{count} Pack of Provisions",
     "other": "{count} Packs of Provisions"
@@ -944,6 +953,7 @@
   "5a3e09902ee33d82": "Unknown glade",
   "5a3f7b15b38b4486": "Wildcard blueprints",
   "5a4b0961953256db": "high interest",
+  "5a8769962f7e59a4": "Remove all workers",
   "5a970a9eea497e65": {
     "one": "{count} glade revealed",
     "other": "{count} glades revealed"
@@ -1054,6 +1064,7 @@
   "6504589ac6619174": "Ingredient: {goods}",
   "65123ca4f9fa43ff": "{goods} in storage, {cysts}",
   "652a13d69ab62ceb": "Game menu",
+  "6535c958487b78e1": "{keys} on Corruption in {stop}",
   "6543430b792e0030": "Stop Rain Engines",
   "654dec30f8c3afc5": "off the map",
   "65dcb5ecd796d644": "In blast radius: {targets}",
@@ -1169,7 +1180,6 @@
   "71f2180393295917": "@GameUI_Stats_ForbiddenGladesDiscovered Forbidden Glades",
   "7220e6a4a15efd11": "Menu wrap",
   "726aed34dce2d051": "Read the current hex",
-  "72812086917c1416": "{ready} free in shelters",
   "72a37ea2264d12cf": "{action}. Press the new key, or {escape} to cancel",
   "72ac68ec9bcdf7a8": "won",
   "72d2fbf5e2bbedae": {
@@ -1178,6 +1188,10 @@
   },
   "72fddc2b9230f61b": "Grave",
   "73346a9a42f9b82b": "Scanner: next or previous item",
+  "734f7246e4599e06": {
+    "one": "{ready} free space in shelters",
+    "other": "{ready} free spaces in shelters"
+  },
   "735beee2e390c797": "Minimum",
   "73817b249283c8b9": "Lower priority",
   "7383e3feacc36f10": {
@@ -1209,6 +1223,7 @@
   "74da314917de9767": "No gathering nodes in range",
   "7508386a20565f5c": "tab",
   "755bbc3baea79102": "Keyword removed",
+  "756f40b826595e54": "Hold {key} while changing a number to change it by 5, where the game allows it.",
   "7581918d94b3cf17": {
     "one": "{count} Amber",
     "other": "{count} Amber"
@@ -1253,6 +1268,7 @@
   "78cbc872d873c8d4": "Numpad 0",
   "78f72b9326259029": "not enough",
   "790f5dfff0cec7ee": "{index} of {total}",
+  "7912a42137811ba4": "Destroy without asking",
   "796efc9a6ddb7dd4": "Ready to deliver",
   "799c269135742a36": "Controls",
   "79f8c39229601e65": "{name}, {grade}",
@@ -1416,6 +1432,7 @@
   "8bdc11405e7ea1df": "No blueprint this expedition",
   "8bec262fd9b1ea10": "Removed: {name}",
   "8bfdb93cafaa9147": "Keywords",
+  "8c052c303fa204e7": "Move cursor to the nearest running Rain Engines",
   "8c0d2b6f0d574eb9": "{altar}, charges at {reputation} reputation",
   "8c190a3c07e06cdd": "In storage",
   "8c35e2b5f59de734": "No running engines",
@@ -1510,6 +1527,7 @@
   },
   "9496dcbb88353927": "No building or resource",
   "950eac76bc626a08": "Cornerstone available",
+  "952cdbc5f5b73b74": "Fill all empty worker slots",
   "956f98ffe9cd7e73": "Tree marking: rectangle or single trees",
   "95df24542723e485": "Bought {good} on credit",
   "965c7f6ce4f494df": "row {number}",
@@ -1673,7 +1691,9 @@
   "a595e165e94aa2ad": "Villagers killed: {count}",
   "a5e3133c5fbfa53e": "Right Parenthesis",
   "a60986e5b9542285": "Mark mode, rectangle",
+  "a60bb00985ba482b": "Fill all empty worker slots, or remove all workers",
   "a656107e99c71dea": "Statistics",
+  "a65c1169a25d5bb0": "Tree marking: apply, excluding trees on the edge of glades",
   "a69071b8cbb01289": {
     "one": "{count} Waterskin",
     "other": "{count} Waterskins"
@@ -1690,6 +1710,7 @@
   "a6fffccf2d95e20b": "sold",
   "a70d6c30ac4a746c": "Biome: {name}",
   "a72c9b45ca0bcc26": "{recipe}, new",
+  "a7435cb833e7fa3f": "Move cursor to the nearest Blightrot Cysts",
   "a744a3293f2d7ecf": "Blightrot Cyst spawned",
   "a783f5d6e79aa7aa": "OneCore voices",
   "a791bc7a4ad0565c": {
@@ -2076,6 +2097,7 @@
     "one": "{count} Grasscap Mushrooms (Large)",
     "other": "{count} Grasscap Mushrooms (Large)"
   },
+  "cdf555ee2aae9c0d": "Hold {key} while changing a priority to change it for all of that type.",
   "ce3c06458401964d": "{chance} chance of {good}",
   "ce4cd2eb6892d4bc": {
     "one": "{count} Clay Node (Large)",
@@ -2248,6 +2270,7 @@
   "ddbd1f4a8b2bf3ac": "Scanner: return cursor to where it was before the jump",
   "ddd1bb4f5284b0ab": "Game speed 1x, 1.5x, 2x, 3x",
   "dde5f71d6c936233": "Marked {name}",
+  "de449343e2c2beee": "Hold {key} while changing a number to change it in larger steps.",
   "de8d113c83f33569": {
     "one": "{count} Manufactory",
     "other": "{count} Manufactories"
@@ -2468,6 +2491,7 @@
   "f144a3e6da53871b": "Backslash",
   "f144dcc35b208233": "{index} of {count}",
   "f173db6fca22bfcb": "burns {time}",
+  "f19b57921436c684": "Hold {key} while changing a priority on the map to set it to the lowest or highest.",
   "f19badb6df2335de": "Rewards: {rewards}",
   "f19ec0808a95e2ee": "Next or previous part of the screen",
   "f1f58e87bdcb612e": "Go to woodcutters",
@@ -2619,7 +2643,6 @@
     "other": "{count} Leech Broodmothers (Small)"
   },
   "fea4e95b43860c07": "in {season}",
-  "fec7d6a050c30127": "Move cursor to the event's location",
   "feca4c4c6d4b8c51": {
     "one": "{count} Fish",
     "other": "{count} Fish"

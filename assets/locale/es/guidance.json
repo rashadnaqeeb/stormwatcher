@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "Cada cierto tiempo, la Reina te ofrecerá poderosos elementos claves. Pulsa {next} hasta llegar a {stop}, y luego {press} en Elementos claves.",
   "guidance.alert.hostility": "Una Hostilidad del bosque alta durante la tormenta aplastará la Determinación de tu pueblo. Para reducir la Hostilidad, desasigna taladores, sacrifica combustible en el hogar ancestral o construye hogares adicionales. Para conocer las fuentes de Hostilidad, pulsa {go} en el mapa, y luego {details} en Hostilidad del bosque.",
   "guidance.good.scrolls": "Bienes de servicio que se usan para formación. No está disponible en este tutorial. Pulsa {press} en este bien, dentro del evento en claro, para cambiar de recurso.",
+  "guidance.shortcuts.intro": "Estas son algunas de las combinaciones de teclas útiles que todo adelantado debería conocer. Las combinaciones de teclas se pueden cambiar en el menú del mod.",
+  "guidance.shortcuts.tree": "{press} sobre un árbol",
+  "guidance.shortcuts.single_tree": "Marcar o desmarcar un solo árbol",
+  "guidance.shortcuts.marked_tree": "{press} sobre un árbol marcado",
+  "guidance.shortcuts.destroy_unasked": "Destruir sin preguntar",
+  "guidance.shortcuts.engines_all": "Parar todos los motores de lluvia del asentamiento",
+  "guidance.shortcuts.corruption": "{keys} sobre Podredumbre en {stop}",
+  "guidance.shortcuts.hold.all": "Mantén pulsado {key} al cambiar una prioridad para cambiarla en todos los de este tipo.",
+  "guidance.shortcuts.hold.limit": "Mantén pulsado {key} al cambiar una prioridad en el mapa para ponerla al mínimo o al máximo.",
+  "guidance.shortcuts.hold.large": "Mantén pulsado {key} al cambiar un número para cambiarlo en pasos más grandes.",
+  "guidance.shortcuts.hold.five": "Mantén pulsado {key} al cambiar un número para cambiarlo de 5 en 5, donde el juego lo permita.",
   "guidance.intro.title": "Introducción",
   "guidance.bind.tutorial.repeat": "Repetir la instrucción del tutorial"
 }

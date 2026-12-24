@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "Von Zeit zu Zeit bietet dir die Königin mächtige Grundsteine an. Drücke {next}, bis du „{stop}“ hörst, dann {press} auf „Grundsteine“.",
   "guidance.alert.hostility": "Wenn der Wald während des Sturms eine hohe Feindseligkeit aufweist, zerstört das die Entschlossenheit deiner Dorfbewohner. Um die Feindseligkeit zu verringern, rufe Holzfäller zurück, opfere in der Ur-Feuerstelle Brennstoff oder baue zusätzliche Feuerstellen. Um mehr über Quellen von Feindseligkeit zu erfahren, drücke {go} auf der Karte, dann {details} auf „Feindseligkeit des Waldes“.",
   "guidance.good.scrolls": "Dienstwaren, die für die Bildung eingesetzt werden. In diesem Tutorial nicht verfügbar. Drücke im Lichtungsereignis {press} darauf, um zu einer anderen Ressource zu wechseln.",
+  "guidance.shortcuts.intro": "Diese nützlichen Tastatur-Shortcuts sollte jeder Statthalter kennen. Die Tastenbelegung kann im Mod-Menü angepasst werden.",
+  "guidance.shortcuts.tree": "{press} auf einem Baum",
+  "guidance.shortcuts.single_tree": "Einzelnen Baum markieren oder Markierung aufheben",
+  "guidance.shortcuts.marked_tree": "{press} auf einem markierten Baum",
+  "guidance.shortcuts.destroy_unasked": "Ohne Nachfrage abreißen",
+  "guidance.shortcuts.engines_all": "Alle Regenmaschinen der Siedlung stoppen",
+  "guidance.shortcuts.corruption": "{keys} auf „Verderbnis“ unter „{stop}“",
+  "guidance.shortcuts.hold.all": "Halte {key}, während du eine Priorität änderst, um sie für alle dieser Art zu ändern.",
+  "guidance.shortcuts.hold.limit": "Halte {key}, während du auf der Karte eine Priorität änderst, um sie auf die niedrigste oder höchste zu setzen.",
+  "guidance.shortcuts.hold.large": "Halte {key}, während du eine Zahl änderst, um sie in größeren Schritten zu ändern.",
+  "guidance.shortcuts.hold.five": "Halte {key}, während du eine Zahl änderst, um sie um 5 zu ändern, wo das Spiel es erlaubt.",
   "guidance.intro.title": "Intro",
   "guidance.bind.tutorial.repeat": "Tutorial-Anweisung wiederholen"
 }

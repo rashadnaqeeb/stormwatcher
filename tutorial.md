@@ -151,6 +151,7 @@ To assign workers without opening the building panel:
 
 * Press Right Bracket or Left Bracket to cycle through available species
 * Press Shift+Right Bracket or Shift+Left Bracket to add or remove a worker
+* Press Ctrl+Shift+Right Bracket to fill every empty slot, or Ctrl+Shift+Left Bracket to remove every worker
 
 Tip: Beavers are the best choice for the Woodcutters' Camp. They have its specialization, Woodworking, which gives them a chance of bringing in bonus wood.
 
@@ -252,7 +253,7 @@ Use the scanner to locate a Small Glade, press Home to jump there, then move you
 To mark trees for harvesting:
 
 1. Move your cursor to any tree and press Enter to enter tree marking mode.
-2. **Rectangle mode (default)**: Press Space on one tree to set the first corner, move to another tree and press Space to set the opposite corner. This selects all trees in the rectangle. Press Enter to confirm the selection. If some of these trees are at the edge of a glade, the mod warns you, and Enter again confirms.
+2. **Rectangle mode (default)**: Press Space on one tree to set the first corner, move to another tree and press Space to set the opposite corner. This selects all trees in the rectangle. Press Enter to confirm the selection. If some of these trees are at the edge of a glade, the mod warns you, and Enter again confirms. Ctrl+Enter leaves those trees out instead.
 3. **Single select mode**: Press Tab while in tree marking mode to switch to single select. Move to individual trees and press Space to toggle each one. Press Enter when finished.
 
 To unmark trees, press Enter on an already-marked tree. This enters unmarking mode, which works the same way: use rectangle or single select to choose which trees to unmark.

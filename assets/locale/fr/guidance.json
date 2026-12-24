@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "De temps à autre, Sa Majesté la reine vous offrira de puissants piliers. Appuyez sur {next} jusqu'à entendre {stop}, puis sur {press} à la ligne Piliers.",
   "guidance.alert.hostility": "Une Hostilité de la forêt forte pendant la Tempête réduit considérablement la Résolution du peuple. Pour faire baisser l'Hostilité, désaffectez des bûcherons, sacrifiez des combustibles à l'ancien foyer ou construisez d'autres foyers. Pour en savoir plus sur les sources d'Hostilité, appuyez sur {go} depuis la carte, puis sur {details} à la ligne Hostilité de la forêt.",
   "guidance.good.scrolls": "Des marchandises de service qui servent à l'Éducation. Inaccessibles pendant ce tutoriel. Dans l'événement de clairière, appuyez sur {press} à cette ligne pour basculer sur une autre ressource.",
+  "guidance.shortcuts.intro": "Voici quelques raccourcis utiles que chaque émissaire se doit de connaître. Vous pouvez modifier les raccourcis clavier dans le menu du mod.",
+  "guidance.shortcuts.tree": "{press} sur un arbre",
+  "guidance.shortcuts.single_tree": "Marquer ou démarquer un seul arbre",
+  "guidance.shortcuts.marked_tree": "{press} sur un arbre marqué",
+  "guidance.shortcuts.destroy_unasked": "Détruire sans demander",
+  "guidance.shortcuts.engines_all": "Arrêter tous les moteurs à pluie de la colonie",
+  "guidance.shortcuts.corruption": "{keys} sur Corruption dans {stop}",
+  "guidance.shortcuts.hold.all": "Maintenir {key} enfoncé tout en changeant une priorité pour la changer pour tous ceux de ce type.",
+  "guidance.shortcuts.hold.limit": "Maintenir {key} enfoncé tout en changeant une priorité sur la carte pour la mettre au minimum ou au maximum.",
+  "guidance.shortcuts.hold.large": "Maintenir {key} enfoncé tout en changeant un nombre pour le changer par plus grands paliers.",
+  "guidance.shortcuts.hold.five": "Maintenir {key} enfoncé tout en changeant un nombre pour le changer de 5 en 5, là où le jeu le permet.",
   "guidance.intro.title": "Introduction",
   "guidance.bind.tutorial.repeat": "Répéter la consigne du tutoriel"
 }

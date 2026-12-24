@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "Od czasu do czasu Królowa zaoferuje ci potężne Kamienie Węgielne. Naciskaj {next}, aż usłyszysz: {stop}, a potem naciśnij {press} na pozycji Kamienie Węgielne.",
   "guidance.alert.hostility": "Wysoka Wrogość Lasu podczas burzy złamie Determinację twoich osadników. Aby obniżyć Wrogość, odpisz drwali, poświęcaj paliwo w Starożytnym Palenisku lub wybuduj dodatkowe paleniska. Aby poznać źródła Wrogości, naciśnij {go} na mapie, a potem {details} na pozycji Wrogość Lasu.",
   "guidance.good.scrolls": "Dobro usługowe używane w Edukacji. Niedostępne w tym samouczku. Naciśnij na nim {press} w Wydarzeniu na Polanie, aby zmienić je na inny zasób.",
+  "guidance.shortcuts.intro": "Oto kilka przydatnych skrótów, które powinien znać każdy Namiestnik. Skróty klawiszowe można zmienić w menu moda.",
+  "guidance.shortcuts.tree": "{press} na drzewie",
+  "guidance.shortcuts.single_tree": "Oznacz lub odznacz jedno drzewo",
+  "guidance.shortcuts.marked_tree": "{press} na oznaczonym drzewie",
+  "guidance.shortcuts.destroy_unasked": "Zniszcz bez pytania",
+  "guidance.shortcuts.engines_all": "Zatrzymaj wszystkie Silniki Deszczowe w osadzie",
+  "guidance.shortcuts.corruption": "{keys} na pozycji Zepsucie w części {stop}",
+  "guidance.shortcuts.hold.all": "Przytrzymaj {key} podczas zmiany priorytetu, aby zmienić go dla wszystkich tego typu.",
+  "guidance.shortcuts.hold.limit": "Przytrzymaj {key} podczas zmiany priorytetu na mapie, aby ustawić najniższy lub najwyższy.",
+  "guidance.shortcuts.hold.large": "Przytrzymaj {key} podczas zmiany liczby, aby zmieniać ją większymi krokami.",
+  "guidance.shortcuts.hold.five": "Przytrzymaj {key} podczas zmiany liczby, aby zmieniać ją o 5, tam gdzie gra na to pozwala.",
   "guidance.intro.title": "Intro",
   "guidance.bind.tutorial.repeat": "Powtórz polecenie samouczka"
 }

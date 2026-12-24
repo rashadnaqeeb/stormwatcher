@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "Di tanto in tanto la Regina ti offre pietre angolari potenti. Premi {next} fino alla sezione {stop}, poi {press} su Pietre angolari da scegliere.",
   "guidance.alert.hostility": "L'ostilità alta della foresta durante la tempesta abbatterà la determinazione della tua gente. Per diminuire l'ostilità ferma i taglialegna, sacrifica del combustibile nel Focolare antico o costruisci focolari aggiuntivi. Per scoprire di più sulle fonti dell'ostilità premi {go} sulla mappa, poi {details} su Ostilità della foresta.",
   "guidance.good.scrolls": "Beni di servizio usati per l'istruzione. Non disponibili in questo tutorial. Nell'evento radura premi {press} su questa voce per passare a un'altra risorsa.",
+  "guidance.shortcuts.intro": "Ecco alcune scorciatoie utili che ogni governatore dovrebbe conoscere. I tasti possono essere cambiati nel menu della mod.",
+  "guidance.shortcuts.tree": "{press} su un albero",
+  "guidance.shortcuts.single_tree": "Contrassegna un solo albero o rimuovi il contrassegno",
+  "guidance.shortcuts.marked_tree": "{press} su un albero contrassegnato",
+  "guidance.shortcuts.destroy_unasked": "Distruggi senza chiedere",
+  "guidance.shortcuts.engines_all": "Ferma tutti i motori a pioggia dell'insediamento",
+  "guidance.shortcuts.corruption": "{keys} su Corruzione in {stop}",
+  "guidance.shortcuts.hold.all": "Tieni premuto {key} quando cambi una priorità per cambiarla a tutti quelli dello stesso tipo.",
+  "guidance.shortcuts.hold.limit": "Tieni premuto {key} quando cambi una priorità sulla mappa per impostarla al minimo o al massimo.",
+  "guidance.shortcuts.hold.large": "Tieni premuto {key} quando cambi un numero per cambiarlo a passi più grandi.",
+  "guidance.shortcuts.hold.five": "Tieni premuto {key} quando cambi un numero per cambiarlo di 5 alla volta, dove il gioco lo permette.",
   "guidance.intro.title": "Introduzione",
   "guidance.bind.tutorial.repeat": "Ripeti l'istruzione del tutorial"
 }

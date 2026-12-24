@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "一定間隔ごとに女王は強力な要石を提供してくれます。{stop}と読まれるまで{next}を押し、要石の項目で{press}を押してください。",
   "guidance.alert.hostility": "敵意が高い状態で嵐を迎えると住民たちの士気は挫かれます。敵意を下げるには木こりを解任するか古代の焚火で燃焼の供犠を行うか、追加の焚火を設置してください。敵意の源についての詳しい情報は、マップで{go}を押し、森の敵意の項目で{details}を押すと確認できます。",
   "guidance.good.scrolls": "教育のために用いられるサービス用物資です。チュートリアルでは利用できません。空き地イベントでこの物資に移動し、{press}を押すと別の物資に変更できます。",
+  "guidance.shortcuts.intro": "全ての総督が押さえておくべき有益なショートカットの一部を紹介しましょう。キー割り当てはモッドメニューより変更可能です。",
+  "guidance.shortcuts.tree": "木の上で{press}",
+  "guidance.shortcuts.single_tree": "木を1本だけ伐採指定、または指定解除",
+  "guidance.shortcuts.marked_tree": "伐採指定済みの木の上で{press}",
+  "guidance.shortcuts.destroy_unasked": "確認なしで解体",
+  "guidance.shortcuts.engines_all": "入植地の雨力エンジンをすべて停止",
+  "guidance.shortcuts.corruption": "{stop}の汚染の上で{keys}",
+  "guidance.shortcuts.hold.all": "優先度の変更時に同じ種類すべての優先度を変更 {key}長押し",
+  "guidance.shortcuts.hold.limit": "マップでの優先度の変更時に最低または最高に設定 {key}長押し",
+  "guidance.shortcuts.hold.large": "数値の変更時に大きく変更 {key}長押し",
+  "guidance.shortcuts.hold.five": "数値の変更時に5ずつ変更（ゲームが対応している場合） {key}長押し",
   "guidance.intro.title": "オープニング",
   "guidance.bind.tutorial.repeat": "チュートリアルの指示をもう一度聞く"
 }

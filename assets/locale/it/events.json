@@ -104,5 +104,5 @@
   "events.history": "Eventi",
   "events.history.no_place": "Nessun luogo",
   "events.bind.line": "Evento precedente o successivo",
-  "events.bind.jump": "Porta il cursore sul luogo dell'evento"
+  "events.bind.jump": "Porta il cursore sull'evento più recente, o su quello scelto con Alt+Freccia su o Alt+Freccia giù"
 }

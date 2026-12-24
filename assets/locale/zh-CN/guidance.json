@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "女王不时会提供威力强大的基石。按 {next} 移到 {stop}，再到基石一项按 {press}。",
   "guidance.alert.hostility": "在风暴季期间，森林的高度敌意会让人民的满意度跌至谷底。要降低敌意，可取消指派伐木工人，向古老火塘献祭燃料，或者建造额外的火塘。要了解敌意来源，请在地图上按 {go}，再到森林的敌意一项按 {details}。",
   "guidance.good.scrolls": "用于教育的服务用品。本教程中不可用。在森林空地事件中移到该物品，按 {press} 即可切换到另一种资源。",
+  "guidance.shortcuts.intro": "这里有一些每个总督都应该知道的实用快捷键。键位绑定可以在模组菜单中更改。",
+  "guidance.shortcuts.tree": "在树木上按 {press}",
+  "guidance.shortcuts.single_tree": "标记或取消标记单棵树木",
+  "guidance.shortcuts.marked_tree": "在已标记的树木上按 {press}",
+  "guidance.shortcuts.destroy_unasked": "直接移除，不再询问",
+  "guidance.shortcuts.engines_all": "停止定居点内的所有雨发动机",
+  "guidance.shortcuts.corruption": "在“{stop}”中的“腐蚀”上按 {keys}",
+  "guidance.shortcuts.hold.all": "按住 {key} 更改优先级，会更改所有同类的优先级。",
+  "guidance.shortcuts.hold.limit": "在地图上按住 {key} 更改优先级，会将其设为最低或最高。",
+  "guidance.shortcuts.hold.large": "按住 {key} 更改数字，会以更大的幅度更改。",
+  "guidance.shortcuts.hold.five": "按住 {key} 更改数字，会在游戏允许的地方每次更改 5。",
   "guidance.intro.title": "开场动画",
   "guidance.bind.tutorial.repeat": "重复教程指示"
 }

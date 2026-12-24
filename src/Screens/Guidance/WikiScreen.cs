@@ -152,6 +152,7 @@ namespace ATSAccessibility.Screens.Guidance {
 				// A guide topic is its header and its text. Some topics compose their text from the
 				// game's state (the key bindings), so it is read again on every render of the page.
 				var topic = basic.Topic;
+				if (OperatingTexts.IsShortcuts(topic)) return doc => OperatingTexts.Shortcuts(doc.Heading(topic.label.Text), topic);
 				return doc => doc.Heading(topic.label.Text).Text(topic.Text);
 			}
 			return Details.Source(Thing(slot));

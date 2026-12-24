@@ -4,10 +4,17 @@
 
 ### New features
 
+- Ctrl+Shift+Right Bracket fills every empty worker slot in a building with the chosen species, and Ctrl+Shift+Left Bracket removes every worker.
+- Ctrl+Enter while marking trees marks your selection without the trees on the edge of glades.
+- Ctrl+B moves the cursor to the nearest Blightrot Cysts, and Ctrl+P to the nearest running Rain Engines.
+- Stopping the Rain Engines in a building is now Ctrl+Shift+P.
+- The encyclopedia's Useful Shortcuts topic now lists the mod's keys.
+
 ### Bug fixes
 
 - The species list on V now reads each need's description after its numbers.
 - The scanner's Page keys can be changed in Key Bindings again.
+- The species list on V now says clearly how many spaces in shelters are free or under construction, such as "1 free space in shelters".
 
 ### Internal
 

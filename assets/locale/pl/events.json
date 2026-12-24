@@ -108,5 +108,5 @@
   "events.history": "Wydarzenia",
   "events.history.no_place": "Brak położenia na mapie",
   "events.bind.line": "Poprzednie lub następne wydarzenie",
-  "events.bind.jump": "Przenieś kursor na miejsce wydarzenia"
+  "events.bind.jump": "Przenieś kursor na najnowsze wydarzenie lub na wybrane klawiszami Alt+Strzałka w górę lub Alt+Strzałka w dół"
 }

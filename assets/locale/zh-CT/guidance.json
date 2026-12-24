@@ -23,6 +23,17 @@
   "guidance.alert.cornerstone": "女王不時會提供威力強大的基石給你。按 {next} 直到「{stop}」，然後在「基石」上按 {press}。",
   "guidance.alert.hostility": "風暴期間森林的高度敵意會摧毀你人民的信念。如需降低敵意，請取消指派伐木工、在遠古爐床獻祭燃料，或是建造額外的爐床。如需了解敵意來源，請在地圖上按 {go}，然後在「森林的敵意」上按 {details}。",
   "guidance.good.scrolls": "用於教育的服務貨物。無法在教學課程中使用。在林間空地事件中移到這項貨物，再按 {press} 即可更換為其他資源。",
+  "guidance.shortcuts.intro": "以下是每個總督都應知曉的實用快速鍵。可以在模組選單中更改按鍵綁定。",
+  "guidance.shortcuts.tree": "在樹木上按 {press}",
+  "guidance.shortcuts.single_tree": "標記或取消標記單棵樹木",
+  "guidance.shortcuts.marked_tree": "在已標記的樹木上按 {press}",
+  "guidance.shortcuts.destroy_unasked": "直接摧毀，不再詢問",
+  "guidance.shortcuts.engines_all": "停止聚落內的所有雨水引擎",
+  "guidance.shortcuts.corruption": "在「{stop}」中的「變異」上按 {keys}",
+  "guidance.shortcuts.hold.all": "按住 {key} 變更優先度，會變更所有同類的優先度。",
+  "guidance.shortcuts.hold.limit": "在地圖上按住 {key} 變更優先度，會將其設為最低或最高。",
+  "guidance.shortcuts.hold.large": "按住 {key} 變更數字，會以更大的幅度變更。",
+  "guidance.shortcuts.hold.five": "按住 {key} 變更數字，會在遊戲允許的地方每次變更 5。",
   "guidance.intro.title": "開場動畫",
   "guidance.bind.tutorial.repeat": "重複教學指示"
 }

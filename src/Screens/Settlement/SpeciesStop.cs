@@ -1,3 +1,4 @@
+using ATSAccessibility.Localization;
 using ATSAccessibility.UI.Tooltips.Renderers;
 using System;
 using System.Collections.Generic;
@@ -153,10 +154,15 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (tooltip == null) return null;
 			int ready = race != null ? tooltip.CalculateRacialHousingLeft(race, onlyFinished: true) : tooltip.CalculateBasicHousingLeft(onlyFinished: true);
 			int all = race != null ? tooltip.CalculateRacialHousingLeft(race, onlyFinished: false) : tooltip.CalculateBasicHousingLeft(onlyFinished: false);
-			string kind = race != null ? "housing" : "shelters";
+			int building = all - ready;
+			if (race != null) {
+				return Spoken.Join(
+					ready > 0 ? Loc.T("settlement.species.cell.housing", new { ready }) : null,
+					building > 0 ? Loc.T("settlement.species.cell.housing.building", new { building }) : null);
+			}
 			return Spoken.Join(
-				ready > 0 ? Loc.T("settlement.species.cell." + kind, new { ready }) : null,
-				all > ready ? Loc.T("settlement.species.cell." + kind + ".building", new { building = all - ready }) : null);
+				ready > 0 ? Plurals.Text("settlement.species.cell.shelters", ready, new { ready }) : null,
+				building > 0 ? Plurals.Text("settlement.species.cell.shelters.building", building, new { building }) : null);
 		}
 
 		// The species' favouring switch, a cell of its row: the button of the species' panel. The

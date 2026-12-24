@@ -10,6 +10,8 @@ namespace ATSAccessibility.Map.Tools {
 		public const string Place = "settlement.mode.place";
 		/// <summary>Enter: the same and leave the mode; in tree marking, apply the selection.</summary>
 		public const string Finish = "settlement.mode.finish";
+		/// <summary>Ctrl+Enter in tree marking: apply, leaving out the trees on a glade's edge.</summary>
+		public const string FinishNoEdge = "settlement.mode.finishNoEdge";
 		/// <summary>Tab in tree marking: rectangle or single trees.</summary>
 		public const string Toggle = "settlement.mode.toggle";
 		/// <summary>C in tree marking: select every marked tree.</summary>
@@ -19,6 +21,7 @@ namespace ATSAccessibility.Map.Tools {
 			var keys = SettlementMap.Keys;
 			keys.RegisterModeKey(Place, "maptools.bind.mode.place").AddBinding(Key.Space);
 			keys.RegisterModeKey(Finish, "maptools.bind.mode.finish").AddBinding(Key.Enter).AddBinding(Key.NumpadEnter);
+			keys.RegisterModeKey(FinishNoEdge, "maptools.bind.mode.finishNoEdge").AddBinding(Key.Enter, ctrl: true).AddBinding(Key.NumpadEnter, ctrl: true);
 			keys.RegisterModeKey(Toggle, "maptools.bind.mode.toggle").AddBinding(Key.Tab);
 			keys.RegisterModeKey(All, "maptools.bind.mode.all").AddBinding(Key.C);
 		}

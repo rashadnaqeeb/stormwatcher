@@ -100,5 +100,5 @@
   "events.history": "이벤트",
   "events.history.no_place": "위치 없음",
   "events.bind.line": "이전 또는 다음 사건",
-  "events.bind.jump": "이벤트 위치로 커서 이동"
+  "events.bind.jump": "최신 사건 또는 알트+위쪽 화살표, 알트+아래쪽 화살표 키로 고른 사건의 위치로 커서 이동"
 }

@@ -47,12 +47,14 @@ namespace ATSAccessibility.Screens.Buildings {
 			Bracket("buildings.workerPrevious", "maptools.bind.workerPrevious", "maptools.bind.workerEither", UnityEngine.InputSystem.Key.LeftBracket, -1, false);
 			Bracket("buildings.workerAdd", "maptools.bind.workerAdd", "maptools.bind.workerChange", UnityEngine.InputSystem.Key.RightBracket, +1, true);
 			Bracket("buildings.workerRemove", "maptools.bind.workerRemove", "maptools.bind.workerChange", UnityEngine.InputSystem.Key.LeftBracket, -1, true);
+			Bracket("buildings.workerAddAll", "maptools.bind.workerAddAll", "maptools.bind.workerChangeAll", UnityEngine.InputSystem.Key.RightBracket, +1, true, all: true);
+			Bracket("buildings.workerRemoveAll", "maptools.bind.workerRemoveAll", "maptools.bind.workerChangeAll", UnityEngine.InputSystem.Key.LeftBracket, -1, true, all: true);
 		}
 
-		private static void Bracket(string key, string name, string help, UnityEngine.InputSystem.Key bracket, int direction, bool shift) {
+		private static void Bracket(string key, string name, string help, UnityEngine.InputSystem.Key bracket, int direction, bool shift, bool all = false) {
 			InputManager.Register(key, name, InputCategory.BuildingPanel, () => {
-				if (BuildingPanel.currentBuilding != null) ATSAccessibility.Map.Tools.WorkerKeys.Bracket(BuildingPanel.currentBuilding, direction, shift);
-			}).HelpAs(help).AddBinding(bracket, shift: shift);
+				if (BuildingPanel.currentBuilding != null) ATSAccessibility.Map.Tools.WorkerKeys.Bracket(BuildingPanel.currentBuilding, direction, shift, all);
+			}).HelpAs(help).AddBinding(bracket, ctrl: all, shift: shift);
 		}
 
 		private static void Turn(bool next) {

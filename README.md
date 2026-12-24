@@ -111,7 +111,7 @@ Enter starts typing. Enter again keeps the text, and Escape puts back the old te
 
 ## Keys That Work Everywhere
 
-- Question mark: List the keys that work right now. Each kind of key is a group that Right opens. The list ends with links to the tutorial and this read me. Press the question mark again, or Escape, to close it.
+- Question mark: List the keys that work right now. Each kind of key is a group that Right opens. The list ends with links to the tutorial and this read me. Press the question mark again, or Escape, to close it. For the less obvious keys, see the Useful Shortcuts topic in the game's encyclopedia.
 - Ctrl+M: The mod menu, with settings, key bindings and help
 - F1: Repeat the tutorial's current instruction, during the game's tutorials
 - Alt+Up/Down: Previous and next event in the history
@@ -211,8 +211,10 @@ With the cursor on a building:
 - E: Where its entrance is. This is where workers come and go.
 - D: What it reaches. Gathering camps name the resources in range, production buildings their suppliers and the nearest warehouse, and houses their hearth. You can also press D on a tree, node, pond or fertile soil for the reverse: which of your buildings reach it.
 - B: Blightrot Cysts here, or the way to the nearest ones, with the total and the predicted corruption
+- Ctrl+B: Go to the nearest other building with Blightrot Cysts
 - P: Rain Engines here, or the way to the nearest running ones
-- Ctrl+P: Stop the engines here, without opening the panel
+- Ctrl+P: Go to the nearest other building with running engines
+- Ctrl+Shift+P: Stop the engines here, without opening the panel
 
 ### Workers
 
@@ -222,6 +224,8 @@ Assigning and unassigning workers is the main thing you do in this game, so you 
 - Right bracket / Left bracket: Choose a species, and hear how many are free and what they are good at here
 - Shift+Right bracket: Add a worker of that species
 - Shift+Left bracket: Remove a worker
+- Ctrl+Shift+Right bracket: Fill every empty slot with that species
+- Ctrl+Shift+Left bracket: Remove every worker
 
 The brackets work the same in a building's panel.
 
@@ -254,6 +258,7 @@ While choosing:
 - Tab: Switch between rectangle and single trees
 - C: When unmarking, select every marked tree
 - Enter: Apply. With only the first corner set, the cursor is used as the opposite corner. If cutting those trees would open a glade, the mod warns you, and Enter again confirms.
+- Ctrl+Enter: Apply, but leave out the trees on the edge of glades
 - Escape: Cancel
 
 A woodcutters' camp's panel also has a part called Mode, where you choose whether it avoids glades or cuts only marked trees.
@@ -277,7 +282,7 @@ The scanner finds things for you, on the settlement map and on the world map. It
 - PageUp/Down: Change item
 - Alt+PageUp/Down: Cycle through the instances of an item
 - Home: Move the cursor there
-- Backspace: Put the cursor back where it was. This also works after H, a bookmark or an event jump.
+- Backspace: Put the cursor back where it was. This also works after H, a bookmark, an event jump, Ctrl+B or Ctrl+P.
 - End: Distance and direction
 - Alt+I: Quick info, without moving the cursor
 - Alt+Shift+I: Full details

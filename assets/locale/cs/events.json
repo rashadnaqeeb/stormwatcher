@@ -108,5 +108,5 @@
   "events.history": "Události",
   "events.history.no_place": "Bez místa na mapě",
   "events.bind.line": "Předchozí nebo další událost",
-  "events.bind.jump": "Přesunout kurzor na místo události"
+  "events.bind.jump": "Přesunout kurzor na nejnovější událost nebo na tu vybranou pomocí Alt+Šipka nahoru nebo Alt+Šipka dolů"
 }

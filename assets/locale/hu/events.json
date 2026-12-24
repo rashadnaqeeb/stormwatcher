@@ -100,5 +100,5 @@
   "events.history": "Események",
   "events.history.no_place": "Nincs hozzá hely",
   "events.bind.line": "Előző vagy következő esemény",
-  "events.bind.jump": "Kurzor az esemény helyére"
+  "events.bind.jump": "Kurzor a legújabb eseményhez, vagy ahhoz, amelyet ezekkel választottál ki: Alt+Fel nyíl, Alt+Le nyíl"
 }
