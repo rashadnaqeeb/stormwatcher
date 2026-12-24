@@ -72,15 +72,27 @@ namespace ATSAccessibility.Map {
 			// The game takes no clicks while its input is locked (a cutscene). During a tutorial and
 			// with its tree marking tool on, a building cannot be picked, and the other objects can
 			// but ignore it.
-			if (!target.CanBePicked() || MB.InputService.IsLocked()
-				|| MB.TutorialService.IsActive() || GameMB.ModeService.HarvestMode.Value) {
-				// A tutorial's hold is the game's "Locked for now", as on a control.
-				bool tutorial = MB.TutorialService.IsActive() && !MB.InputService.IsLocked();
-				Speak(Loc.T(tutorial ? "common.press.tutorial_locked" : "map.activate.refused"));
-				return true;
-			}
-			GameMB.GameInputService.Pick(target);
+			if (!target.CanBePicked() || PicksHeld) SpeakRefused();
+			else GameMB.GameInputService.Pick(target);
 			return true;
+		}
+
+		private static bool PicksHeld => MB.InputService.IsLocked() || MB.TutorialService.IsActive()
+			|| GameMB.ModeService.HarvestMode.Value;
+
+		// A tutorial's hold is the game's "Locked for now", as on a control.
+		private static void SpeakRefused() {
+			bool tutorial = MB.TutorialService.IsActive() && !MB.InputService.IsLocked();
+			Speak(Loc.T(tutorial ? "common.press.tutorial_locked" : "map.activate.refused"));
+		}
+
+		/// <summary>Pick a building from off the map (a line of the HUD), which opens its panel, as a
+		/// click on the game's alert about it does. In the game's demolish mode a pick would destroy
+		/// the building, so it is refused there.</summary>
+		public static void OpenBuilding(Building building) {
+			if (building == null) return;
+			if (PicksHeld || !building.CanBePicked() || GameMB.ModeService.BuildingDestructionMode.Value) SpeakRefused();
+			else GameMB.GameInputService.Pick(building);
 		}
 
 		// ---- details of a tile ----
