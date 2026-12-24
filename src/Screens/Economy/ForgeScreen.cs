@@ -9,9 +9,9 @@ using UnityEngine.UI;
 
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
-	/// The cornerstone forge. While it can still forge, three Tab stops: the parts (condition,
-	/// effect, penalty, and what the penalty improves); the cornerstone they make, with its name
-	/// and picture; and the price and the Forge button. (The forge has no move button.)
+	/// The cornerstone forge. While it can still forge, two Tab stops: the parts (condition,
+	/// effect, penalty, and what the penalty improves); and the cornerstone they make, with its name
+	/// and picture, the price and the Forge button. (The forge has no move button.)
 	///
 	/// Enter on a part opens the game's ring of choices, which has its own screen
 	/// (<c>RadialMenuScreen</c>). After forging, the window starts afresh on the next cornerstone.
@@ -45,8 +45,6 @@ namespace ATSAccessibility.Screens.Economy {
 
 			b.BeginStop("result");
 			Result(b, popup);
-
-			b.BeginStop("forge");
 			b.Line("economy:forge:price", () => Loc.T("common.pick.good", new {
 					name = Spoken.GoodName(popup.priceSlot.good), need = popup.priceSlot.good.amount,
 					have = GameMB.StorageService.Main.GetAmount(popup.priceSlot.good.name) }))

@@ -126,7 +126,6 @@ namespace ATSAccessibility.Screens.Choices {
 					.WithRefusal(() => ChoiceParts.PollRefusal(GameMB.OrdersService.GetCurrentlyPickedOrder(), slot.index));
 			}
 
-			b.BeginStop("buttons");
 			b.Poll(popup.pollPanel);
 		}
 

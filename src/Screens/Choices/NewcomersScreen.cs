@@ -25,7 +25,6 @@ namespace ATSAccessibility.Screens.Choices {
 					.WithRefusal(() => ChoiceParts.PollRefusal(GameMB.StateService.Newcomers, slot.index));
 			}
 
-			b.BeginStop("buttons");
 			b.Poll(popup.pollPanel);
 		}
 

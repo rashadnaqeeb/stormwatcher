@@ -127,14 +127,13 @@ namespace ATSAccessibility.Screens.WorldMap {
 			if (title != null) b.PushContext(title.text);
 			foreach (var slot in popup.cycleEffectsSlots) b.CycleEffect(slot);
 			if (title != null) b.PopContext();
-			b.BeginStop("buttons");
 			b.Button(popup.hideButton);
 		}
 	}
 
 	/// <summary>
-	/// Choosing the modifier a world event puts on a field (ModifierPickPopup). Three Tab stops:
-	/// the kind of modifier to list, the modifiers (where focus starts), then Confirm. Enter on a
+	/// Choosing the modifier a world event puts on a field (ModifierPickPopup). Two Tab stops:
+	/// the kind of modifier to list, then the modifiers (where focus starts) and Confirm. Enter on a
 	/// modifier marks it, Enter again unmarks it; Confirm takes the marked one. A modifier the
 	/// field cannot have says the game's reason.
 	/// </summary>
@@ -160,7 +159,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 						.WithRefusal(() => slot.CanBePicked() ? null : slot.GetBlockedTooltipDesc()));
 			}
 
-			b.BeginStop("buttons");
 			b.Button(popup.confirmButton)
 				.WithValue(() => popup.currentModel != null ? popup.currentModel.effect.DisplayName : null)
 				.WithRefusal(() => popup.currentModel == null ? Loc.T("common.pick.nothing") : null);
@@ -187,7 +185,6 @@ namespace ATSAccessibility.Screens.WorldMap {
 						.WithThing(() => MB.Settings.GetSeasonalEffect(effect.name)));
 			}
 
-			b.BeginStop("buttons");
 			// Too many picked: the game's count says so ("4 out of max. 3 selected").
 			b.Button(popup.confirmButton).WithValue(() => popup.picksText.text)
 				.WithRefusal(() => popup.picks.Count > popup.maxPicks ? popup.picksText.text : null);

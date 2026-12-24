@@ -351,7 +351,7 @@ Each order reads its objectives, progress, time left and rewards. Enter delivers
 
 ### Blueprints and Cornerstones
 
-Enter picks. Each blueprint says, for each of its recipes, whether it is new, better or worse than what you already have. Space opens its page, with its cost and ingredients. Reroll and the other buttons are after Tab.
+Enter picks. Each blueprint says, for each of its recipes, whether it is new, better or worse than what you already have. Space opens its page, with its cost and ingredients. Reroll and the other buttons are at the end of the list.
 
 When you hit the cornerstone limit, the game asks which one to give up: mark it with Enter, then press Confirm.
 

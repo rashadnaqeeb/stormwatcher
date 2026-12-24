@@ -12,7 +12,7 @@ using Eremite.View.Popups.CornerstonesLimitPick;
 
 namespace ATSAccessibility.Screens.Choices {
 	/// <summary>
-	/// The cornerstone pick (the game's RewardPickPopup). Two Tab stops: the cornerstones on
+	/// The cornerstone pick (the game's RewardPickPopup). One list: the cornerstones on
 	/// offer, then Reroll, the extra option, Skip with what skipping pays, and the Twitch
 	/// poll.
 	///
@@ -39,7 +39,6 @@ namespace ATSAccessibility.Screens.Choices {
 					.WithRefusal(() => ChoiceParts.PollRefusal(GameMB.CornerstonesService.GetCurrentPick(), slot.index));
 			}
 
-			b.BeginStop("buttons");
 			b.Button(popup.rerollButton).WithResult(popup.rerollButton, () => Names(popup)).ThenFocus(() => First(popup))
 				.WithRefusal(() => GameMB.CornerstonesService.GetRerollsLeft() > 0 ? null : Loc.T("choices.cornerstones.no_rerolls"));
 			b.Button(popup.extendSlot.button, () => ControlLabels.Inside(popup.extendSlot)?.text).WithPrice(popup.extendSlot.good)
@@ -110,7 +109,6 @@ namespace ATSAccessibility.Screens.Choices {
 					.WithResult(slot.button, () => Loc.T(popup.currentPerk == slot.state ? "common.state.selected" : "choices.limit.unmarked"));
 			}
 
-			b.BeginStop("buttons");
 			b.Button(popup.confirmButton)
 				.WithValue(() => popup.currentPerk != null ? Details.NameOf(popup.currentPerk) : null)
 				.WithResult(popup.confirmButton, () => Details.NameOf(popup.currentPerk), name => Asked == null ? Loc.T("choices.limit.removed", new { name })

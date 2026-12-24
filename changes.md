@@ -4,6 +4,9 @@
 
 ### New features
 
+- Buttons that act on a list, such as Reroll, Skip and Confirm, are now at the end of that list in most windows, instead of after Tab.
+- In the deeds window, the sort order is now with the categories.
+
 ### Bug fixes
 
 ### Internal

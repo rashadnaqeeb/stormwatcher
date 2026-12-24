@@ -37,7 +37,6 @@ namespace ATSAccessibility.Map.Tools {
 
 			// The three picture buttons, named by their tooltips. Workplace and house move the
 			// camera there and open that building's panel.
-			b.BeginStop("buttons");
 			b.Button(panel.targetUnitButton);
 			ActorParts.BuildingButton(b, panel.targetWorkplaceButton,
 				() => VillagerPanel.current != null ? PanelParts.BuildingOf(VillagerPanel.current.state.workId) : null,
@@ -115,7 +114,6 @@ namespace ATSAccessibility.Map.Tools {
 			if (panel.statusPanel == null || panel.descText != panel.statusPanel.desc) b.Text(panel.descText);
 			b.Text(panel.cartDescText);
 
-			b.BeginStop("buttons");
 			b.Button(panel.targetUnitButton);
 			ActorParts.BuildingButton(b, panel.targetWorkplaceButton,
 				() => panel.automaton != null ? PanelParts.BuildingOf(panel.automaton.state.workId) : null,

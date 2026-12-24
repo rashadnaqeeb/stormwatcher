@@ -9,7 +9,7 @@ using Eremite.View.HUD;
 
 namespace ATSAccessibility.Screens.Choices {
 	/// <summary>
-	/// The blueprint pick (the game's ReputationRewardsPopup). Two Tab stops: the blueprints on
+	/// The blueprint pick (the game's ReputationRewardsPopup). One list: the blueprints on
 	/// offer, then Reroll, the extra option and the Twitch poll.
 	///
 	/// A blueprint reads as its name, whether an order asks for it, and what it gives
@@ -34,9 +34,7 @@ namespace ATSAccessibility.Screens.Choices {
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
 				b.EndRow();
 			}
-			b.PopContext();
 
-			b.BeginStop("buttons");
 			// The game greys both while the warehouse lacks their price.
 			b.Button(popup.rerollButton).WithPrice(popup.rerollPrice)
 				.WithResult(popup.rerollButton, () => Names(popup)).ThenFocus(() => First(popup))
@@ -49,6 +47,7 @@ namespace ATSAccessibility.Screens.Choices {
 				.WithRefusal(() => GameMB.ReputationRewardsService.CanAffordExtend() ? null
 					: EconomyParts.NotEnough(Spoken.GoodName(popup.extendSlot.good.good)));
 			b.Poll(popup.pollPanel);
+			b.PopContext();
 		}
 
 		// The marker of a building an order asks for, and what the blueprint gives.

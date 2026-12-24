@@ -11,9 +11,9 @@ using TMPro;
 
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
-	/// The Forsaken Altar. With a pick to make during the storm it has four Tab stops: the
-	/// cornerstones on offer; the citadel resources that may be spent; the villagers that may be
-	/// spent; and Skip and moving the building.
+	/// The Forsaken Altar. With a pick to make during the storm it has three Tab stops: the
+	/// cornerstones on offer, with Skip and moving the building after them; the citadel resources
+	/// that may be spent; and the villagers that may be spent.
 	///
 	/// A cornerstone costs an amount of citadel resources, and villagers too while "Pay with Blood"
 	/// is on (they die). The resource and species lines are switches: the game takes the payment
@@ -38,10 +38,10 @@ namespace ATSAccessibility.Screens.Economy {
 		protected override void Build(GraphBuilder b, AltarPanel panel) {
 			if (Active(panel)) {
 				Effects(b, panel);
+				Skip(b, panel);
+				b.Move(panel.moveButton);
 				Currencies(b, panel);
 				Villagers(b, panel);
-				b.BeginStop("buttons");
-				Skip(b, panel);
 			} else {
 				Reader(b, panel).Skip(panel.hideButton, panel.moveButton).Read(panel.inactiveContent.transform);
 				// When it next has something to offer, which the game only marks on the reputation bar.
@@ -50,8 +50,8 @@ namespace ATSAccessibility.Screens.Economy {
 						int reputation = StatusStop.NextAltarCharge();
 						return reputation > 0 ? Loc.T("economy.altar.next", new { reputation }) : Loc.T("economy.altar.none");
 					});
+				b.Move(panel.moveButton);
 			}
-			b.Move(panel.moveButton);
 		}
 
 		// ---- the cornerstones ----

@@ -6,7 +6,7 @@ using ATSAccessibility.UI.Graph;
 namespace ATSAccessibility.Screens.Mod {
 	/// <summary>
 	/// Every registered setting except the keys, as one tree: a group per top category, each ending
-	/// with its reset. The second Tab stop resets them all.
+	/// with its reset. The last line resets them all.
 	/// </summary>
 	public sealed class SettingsScreen: ModScreen {
 		public override string Key => "mod.settings";
@@ -19,7 +19,6 @@ namespace ATSAccessibility.Screens.Mod {
 		public override void Build(GraphBuilder b) {
 			b.BeginStop("settings");
 			foreach (var setting in Shown()) SettingNodes.Emit(b, setting, "set:", ResetIn(b, setting));
-			b.BeginStop("reset");
 			b.AddItem(ControlId.Structural("set:reset"), GraphNodes.Button(
 				() => Loc.T("mod.reset.title", new { what = Loc.T("mod.reset.settings") }),
 				() => SettingsReset.Ask(Loc.T("mod.reset.settings"), Shown())));
@@ -32,7 +31,7 @@ namespace ATSAccessibility.Screens.Mod {
 				() => SettingsReset.Ask(setting.Label, setting)));
 	}
 
-	/// <summary>Every registered action with its keys, by category.</summary>
+	/// <summary>Every registered action with its keys, by category, then the reset of them all.</summary>
 	public sealed class KeyBindingsScreen: ModScreen {
 		/// <summary>The settings category that holds the bindings.</summary>
 		internal const string RootKey = "bindings";
@@ -46,7 +45,6 @@ namespace ATSAccessibility.Screens.Mod {
 			b.BeginStop("keys");
 			foreach (var category in SettingNodes.Ordered(bindings))
 				SettingNodes.Emit(b, category, "key:", SettingsScreen.ResetIn(b, category));
-			b.BeginStop("reset");
 			b.AddItem(ControlId.Structural("key:reset"), GraphNodes.Button(
 				() => Loc.T("mod.reset.title", new { what = Loc.T("mod.reset.keys") }),
 				() => SettingsReset.Ask(Loc.T("mod.reset.keys"), bindings)));

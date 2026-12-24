@@ -9,8 +9,8 @@ using Eremite.WorldMap.UI.Goals;
 namespace ATSAccessibility.Screens.Meta {
 	/// <summary>
 	/// The deeds (the game's GoalsPopup). Tab stops: the
-	/// currencies, the deeds (where focus starts), the categories, the order
-	/// of the list.
+	/// currencies, the deeds (where focus starts), the categories with the
+	/// order of the list after them.
 	///
 	/// A deed is one line: its name, its progress, what it asks and its rewards. Enter claims a
 	/// finished one, in the citadel, and switches tracking on any other. Space reads its rewards.
@@ -33,8 +33,7 @@ namespace ATSAccessibility.Screens.Meta {
 			foreach (var slot in popup.categoriesSlots)
 				b.Tab(slot.button, () => popup.currentCategorySlot == slot, () => slot.nameText.text);
 			b.PopContext();
-
-			b.BeginStop("sort");
+			// Both change what the list of deeds shows.
 			b.Dropdown(popup.searchBar.typeDropdown, () => Loc.T("meta.sort"));
 		}
 
