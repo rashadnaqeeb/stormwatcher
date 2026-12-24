@@ -13,7 +13,7 @@ How to make one of the game's views readable. Read `docs/design.md` first. This 
 
 1. Open the game's view class in `~/ats-rig/game-source` and read it: its fields, what `Show` or `SetUp` does, what each button's listener does.
 2. Look at a `/gui` dump of the live view if the layout matters (which texts sit beside which control, what is hidden). See "Trying it in the game".
-3. Decide the stops: each part of the view a sighted player sees as one block is one Tab stop. Buttons that act on a list go at the end of that list's stop: on a stop of their own, players miss them.
+3. Decide the stops: each part of the view a sighted player sees as one block is one Tab stop. Buttons that act on a list go at the end of that list's stop: on a stop of their own, players with no other reason to press Tab miss them. A view the player tabs through anyway to make its choices, such as a glade event or the port, may end with its button on a stop of its own.
 
 ## A popup
 

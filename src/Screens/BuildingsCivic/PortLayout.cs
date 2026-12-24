@@ -15,11 +15,12 @@ using UnityEngine;
 
 namespace ATSAccessibility.Screens.BuildingsCivic {
 	/// <summary>
-	/// The strider port. After the shared sections (status, workers) come the panel's three boxes
+	/// The strider port. After the shared sections (status, workers) come the panel's boxes
 	/// under the game's own headers, then its one button:
 	///
 	/// - Requirements: the expedition's level, then the goods for the strider and for the crew.
-	/// - Progress: how long the expedition takes or has left, and what the port is waiting for.
+	///   The game's Progress box is one clock, which the level sets, so the level's line reads it:
+	///   how long the expedition takes or has left, and what the port is waiting for.
 	/// - Rewards: the blueprint category and the chances of each treasure chest; once the strider
 	///   is back, the rewards themselves.
 	/// - The button: start, cancel or claim, as the game labels it.
@@ -35,12 +36,11 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				if (panel.port == null) return;
 				bool returned = GraphBuilderControls.Shown(panel.rewardsPanel);
 				sections.Add("port.requirements", First, "buildingscivic.port.requirements", b => Requirements(b, panel), panel.requirementsPanel);
-				sections.Add("port.progress", First + 10, "buildingscivic.port.progress", b => Progress(b, panel), panel.timePanel);
-				sections.Add("port.rewards", First + 20, "buildingscivic.port.rewards", b => {
+				sections.Add("port.rewards", First + 10, "buildingscivic.port.rewards", b => {
 					if (returned) Rewards(b, panel.rewardsPanel);
 					else Chances(b, panel.rewardsPickPanel);
 				}, returned ? (Component)panel.rewardsPanel : panel.rewardsPickPanel);
-				sections.Add("port.action", First + 30, null, b => {
+				sections.Add("port.action", First + 20, null, b => {
 					b.Button(panel.button, () => panel.buttonText.text).OnActivate = () => PressButton(panel);
 				});
 			});
@@ -57,17 +57,21 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var box = panel.requirementsPanel;
 			if (!GraphBuilderControls.Shown(box)) return;
 			var port = panel.port;
-			// A level changes the duration too, so a step says both. Once the strider has left, the
-			// panel's clock counts down and is no longer the duration.
-			Func<string> duration = () => port.WasExpeditionStarted() ? null : BuildingNodes.Fact(Loc.T("buildingscivic.port.duration"), panel.timePanel.timeText.text);
+			// A level changes the duration too, so a step says both. The clock is read on arrival;
+			// what the port is waiting for is live.
+			Func<string> clock = () => Clock(panel);
 			var level = b.Stepper(() => Loc.T("buildingscivic.port.level"),
 					() => Loc.T("common.amount.of", new { amount = port.state.expeditionLevel, max = port.GetCurrentExpeditionModel().maxLevel }),
 					box.minusButton, box.plusButton)
-				.WithValue(duration, live: false)
-				.WithDetails(Hint(box))
+				.WithValue(clock, live: false)
+				.WithValue(() => Phase(port))
+				.WithDetails(() => Details.OpenPage(doc => {
+					doc.Line(SectionHints.Of(box)?.Invoke());
+					doc.Line(SectionHints.Of(panel.timePanel)?.Invoke());
+				}))
 				// The game fixes the level once the expedition is started.
 				.WithRefusal(() => port.WasDecisionMade() ? Loc.T("buildingscivic.already_started") : null);
-			level.WithAnswer(now => Spoken.Join(now, duration()));
+			level.WithAnswer(now => Spoken.Join(now, clock()));
 
 			Goods(b, box.strider, "GameUI_PortPanel_Requirements_StriderHeader");
 			Goods(b, box.crew, "GameUI_PortPanel_Requirements_CrewHeader");
@@ -110,14 +114,6 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		}
 
 		// ---- progress ----
-
-		// The clock is read on arrival; what the port is waiting for is live.
-		private static void Progress(GraphBuilder b, PortPanel panel) {
-			if (!GraphBuilderControls.Shown(panel.timePanel)) return;
-			b.Line(panel.timePanel, "time", () => Clock(panel))
-				.WithValue(() => Phase(panel.port))
-				.WithDetails(Hint(panel.timePanel));
-		}
 
 		private static string Clock(PortPanel panel) {
 			var port = panel.port;

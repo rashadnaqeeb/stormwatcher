@@ -25,7 +25,6 @@
   "buildingscivic.relic.started": "Elindítva",
   "buildingscivic.relic.finished": "Teljesítve",
   "buildingscivic.already_started": "Már folyamatban",
-  "buildingscivic.port.progress": "Haladás",
   "buildingscivic.port.duration": "Időtartam",
   "buildingscivic.port.time_left": "Hátralévő idő",
   "buildingscivic.port.phase.workers": "munkásokra vár",

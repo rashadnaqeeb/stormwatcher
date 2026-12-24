@@ -44,7 +44,6 @@
 	"buildingscivic.already_started": "Already started",
 	"_port": "The port's building panel",
 	"buildingscivic.port.requirements": "@GameUI_PortPanel_RequirementsHeader Requirements",
-	"buildingscivic.port.progress": "Progress",
 	"buildingscivic.port.rewards": "@GameUI_RelicPanel_RewardsHeader Rewards",
 	"buildingscivic.port.level": "@WorldUI_CycleEnd_LevelHeader Level",
 	"buildingscivic.port.duration": "Duration",

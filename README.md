@@ -335,7 +335,7 @@ Once started, the start button becomes Cancel, which you hold. When it is solved
 
 ### Strider Port
 
-Set the level with Left and Right, choose the goods, and press the start button. Then assign workers to bring the goods. When the strider comes back, claim the rewards.
+Set the level with Left and Right, choose the goods, and press the start button. Then assign workers to bring the goods. Once started, the Level line also says what the expedition is doing and how much time is left. When the strider comes back, claim the rewards.
 
 ### Warehouse
 

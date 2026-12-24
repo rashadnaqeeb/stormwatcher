@@ -28,7 +28,6 @@
   "buildingscivic.relic.started": "Розпочато",
   "buildingscivic.relic.finished": "Завершено",
   "buildingscivic.already_started": "Уже триває",
-  "buildingscivic.port.progress": "Прогрес",
   "buildingscivic.port.duration": "Тривалість",
   "buildingscivic.port.time_left": "Залишилось часу",
   "buildingscivic.port.phase.workers": "чекає на робітників",

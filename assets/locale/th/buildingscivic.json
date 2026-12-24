@@ -25,7 +25,6 @@
   "buildingscivic.relic.started": "เริ่มแล้ว",
   "buildingscivic.relic.finished": "สำเร็จ",
   "buildingscivic.already_started": "เริ่มไปแล้ว",
-  "buildingscivic.port.progress": "ความคืบหน้า",
   "buildingscivic.port.duration": "ระยะเวลา",
   "buildingscivic.port.time_left": "เวลาที่เหลือ",
   "buildingscivic.port.phase.workers": "รอคนงาน",
