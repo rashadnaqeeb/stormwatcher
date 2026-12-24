@@ -1653,8 +1653,23 @@
 		]
 	},
 	"Port": {
+		"states": {
+			"strider": [
+				"docked",
+				"away"
+			]
+		},
 		"text": [
 			"Un quai de bois avec deux huttes à toit rouge côte à côte à l'arrière, et une étroite jetée qui s'avance depuis le côté gauche de l'avant.",
+			{
+				"strider=docked": "Dans l'eau, à droite de la jetée, un insecte géant se tient sur six longues pattes fines et articulées, le dos plus haut que le toit de la hutte de gauche."
+			},
+			{
+				"strider=docked": "L'insecte tourne le dos au quai et a des plaques de carapace brun doré, une petite tête aux yeux bleus et au museau pointu, et deux longues griffes pâles aux bouts crochus qui pendent à l'avant."
+			},
+			{
+				"strider=docked": "Sur le dos de l'insecte, entre deux tambours de bois à peau claire, est assis un ornithorynque en chapeau et manteau bleus, une mailloche de tambour dans chaque main."
+			},
 			"La hutte de droite est haute et étroite, avec un toit très incliné en bardeaux, des murs de planches jaunes et une charpente de bois pâle.",
 			"Sa façade est ouverte, avec des rideaux rouges, deux harpons appuyés à côté de l'ouverture, et une lanterne de fer à lueur orange suspendue au-dessus.",
 			"Deux bancs sculptés se trouvent le long de son mur de gauche, face à l'autre hutte.",

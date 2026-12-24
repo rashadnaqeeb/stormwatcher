@@ -1653,8 +1653,23 @@
 		]
 	},
 	"Port": {
+		"states": {
+			"strider": [
+				"docked",
+				"away"
+			]
+		},
 		"text": [
 			"Dřevěné molo se dvěma chatrčemi s červenými střechami vedle sebe vzadu a úzkou lávkou vybíhající z levé části předku.",
+			{
+				"strider=docked": "Ve vodě vpravo od lávky stojí na šesti dlouhých, tenkých, článkovaných nohách obří hmyz, jehož hřbet je výš než střecha levé chatrče."
+			},
+			{
+				"strider=docked": "Hmyz je otočený směrem od mola a má zlatohnědé pancéřové pláty, malou hlavu s modrýma očima a špičatým čumákem a dva dlouhé světlé drápy se zahnutými konci, které visí vpředu."
+			},
+			{
+				"strider=docked": "Na hřbetě hmyzu sedí mezi dvěma dřevěnými bubny se světlou blánou ptakopysk v modrém klobouku a kabátě, s paličkou na buben v každé ruce."
+			},
 			"Chatrč vpravo je vysoká a úzká, se strmou šindelovou střechou, stěnami ze žlutých prken a rámem ze světlých trámů.",
 			"Její předek je otevřený, s červenými závěsy, dvěma harpunami opřenými vedle otvoru a železnou lucernou s oranžovou září, která visí nahoře.",
 			"Podél její levé stěny stojí dvě vyřezávané lavice, obrácené k druhé chatrči.",

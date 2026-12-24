@@ -7,6 +7,7 @@
 - Buttons that act on a list, such as Reroll, Skip and Confirm, are now at the end of that list in most windows, instead of after Tab.
 - In the deeds window, the sort order is now with the categories.
 - In the Strider Port, the expedition's progress is now on the Level line.
+- The description of the Strider Port now includes the strider and its rider while they are at the pier.
 - The choices in a world event now read their full terms, such as "Win a game before year 8 ends, after completing trade routes worth 150 Amber in total."
 
 ### Bug fixes

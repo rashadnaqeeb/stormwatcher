@@ -220,6 +220,9 @@ namespace ATSAccessibility.Looks {
 					case "plant": return field.IsSeeded() ? field.GetRecipe().plant.name : null;
 				}
 			}
+			// The strider stands at the pier until the expedition leaves, and is back with the rewards.
+			if (state == "strider" && building is Port port)
+				return port.WasExpeditionStarted() && !port.AreRewardsWaiting() ? "away" : "docked";
 			return state == "water" && building is Extractor pump ? pump.GetWaterType().Name : null;
 		}
 

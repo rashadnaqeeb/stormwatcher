@@ -1653,8 +1653,23 @@
 		]
 	},
 	"Port": {
+		"states": {
+			"strider": [
+				"docked",
+				"away"
+			]
+		},
 		"text": [
 			"Drewniane molo z dwiema chatami z czerwonymi dachami obok siebie z tyłu i wąskim pomostem wysuniętym z lewej strony frontu.",
+			{
+				"strider=docked": "W wodzie na prawo od pomostu stoi olbrzymi owad na sześciu długich, cienkich, członowanych nogach, z grzbietem wyżej niż dach lewej chaty."
+			},
+			{
+				"strider=docked": "Owad jest zwrócony tyłem do mola i ma złotobrązowe płyty pancerza, małą głowę z niebieskimi oczami i spiczastym pyskiem oraz dwa długie, jasne szpony o haczykowatych końcach, zwisające z przodu."
+			},
+			{
+				"strider=docked": "Na grzbiecie owada, między dwoma drewnianymi bębnami z jasną skórą, siedzi dziobak w niebieskim kapeluszu i płaszczu, z pałką do bębna w każdej ręce."
+			},
 			"Chata po prawej jest wysoka i wąska, ze stromym dachem z gontów, ścianami z żółtych desek i ramą z jasnego drewna.",
 			"Jej front jest otwarty, z czerwonymi zasłonami, dwoma harpunami opartymi obok otworu i żelazną latarnią z pomarańczowym blaskiem wiszącą nad nim.",
 			"Dwie rzeźbione ławki stoją wzdłuż jej lewej ściany, zwrócone do drugiej chaty.",

@@ -1653,8 +1653,23 @@
 		]
 	},
 	"Port": {
+		"states": {
+			"strider": [
+				"docked",
+				"away"
+			]
+		},
 		"text": [
 			"Um cais de madeira com duas cabanas de telhado vermelho lado a lado nos fundos e um píer estreito que se estende do lado esquerdo da frente.",
+			{
+				"strider=docked": "Na água, à direita do píer, um inseto gigante está de pé sobre seis pernas longas, finas e articuladas, com as costas mais altas que o telhado da cabana da esquerda."
+			},
+			{
+				"strider=docked": "O inseto está de costas para o cais e tem placas de carapaça marrom-douradas, uma cabeça pequena com olhos azuis e focinho pontudo, e duas garras longas e claras com pontas em forma de gancho pendendo na frente."
+			},
+			{
+				"strider=docked": "Nas costas do inseto, entre dois tambores de madeira com peles claras, está sentado um ornitorrinco de chapéu e casaco azuis, com uma baqueta de tambor em cada mão."
+			},
 			"A cabana da direita é alta e estreita, com um telhado inclinado de telhas, paredes de tábuas amarelas e uma estrutura de madeira clara.",
 			"A frente dela é aberta, com cortinas vermelhas, dois arpões encostados ao lado da abertura e uma lanterna de ferro com brilho laranja pendurada acima.",
 			"Dois bancos entalhados ficam ao longo da parede esquerda dela, virados para a outra cabana.",

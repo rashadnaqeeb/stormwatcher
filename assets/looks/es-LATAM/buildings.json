@@ -1653,8 +1653,23 @@
 		]
 	},
 	"Port": {
+		"states": {
+			"strider": [
+				"docked",
+				"away"
+			]
+		},
 		"text": [
 			"Un muelle de madera con dos casetas de techo rojo, una al lado de la otra, en la parte trasera, y un angosto embarcadero que se extiende desde el lado izquierdo del frente.",
+			{
+				"strider=docked": "En el agua, a la derecha del embarcadero, hay un insecto gigante sobre seis patas largas, delgadas y articuladas, con el lomo más alto que el techo de la caseta izquierda."
+			},
+			{
+				"strider=docked": "El insecto mira en dirección contraria al muelle y tiene placas de coraza de color café dorado, una cabeza pequeña con ojos azules y hocico puntiagudo, y dos garras largas y pálidas con extremos en forma de gancho que cuelgan al frente."
+			},
+			{
+				"strider=docked": "Sobre el lomo del insecto, entre dos tambores de madera con parches claros, está sentado un ornitorrinco con sombrero y abrigo azules y un mazo de tambor en cada mano."
+			},
 			"La caseta de la derecha es alta y angosta, con un techo de mucha pendiente cubierto de tejas, paredes de tablas amarillas y un armazón de madera clara.",
 			"Su frente está abierto, con cortinas rojas, dos arpones apoyados junto a la abertura y un farol de hierro con resplandor naranja colgando encima.",
 			"Dos bancos tallados están a lo largo de su pared izquierda, frente a la otra caseta.",
